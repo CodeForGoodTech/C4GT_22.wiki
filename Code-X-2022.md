@@ -25,18 +25,16 @@ Please edit this wiki/reach out to us to add more proposals for Code-X 2022.
 
 ## Topic Proposals from 2022
 
-1. [REST API and UI improvements](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2022#rest-api-and-ui-improvements)
+1. [Unified Communication Interface (UCI)](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#unified-communication-interface)
 
-### REST API and UI improvements
+### Unified Communication Interface
 
-**Goal:** Bringing new [FOSSologyUI](https://github.com/fossology/FOSSologyUI) towards completion
+**Goal:** Bringing UCI + Notif interface towards completion
 
 1. Continue work on React repo.
   - Bring in new features.
   - New design patterns.
-2. Improve REST API and expose more endpoints
-  - https://github.com/fossology/fossology/issues?q=is%3Aissue+is%3Aopen+REST
-  - https://github.com/Shruti3004/FOSSology-REST-API/issues
+  - https://github.com/Samagra-Development/uci-pwa
 
 | Category | Rating |
 | :-- | :-- |
