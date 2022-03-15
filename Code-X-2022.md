@@ -25,16 +25,16 @@ Please edit this wiki/reach out to us to add more proposals for Code-X 2022.
 
 ## Unified Communication Interface
 
-### Brief Explanation
+#### Brief Explanation
 The Unified Communications Interface (UCI) aims to democratize the use of different communication channels such as WhatsApp, Telegram, SMS, email and more for governance use cases through a standard configurable manner that is reusable and scalable across all governance use cases.
 
-### Features to be Implemented
+#### Features to be Implemented
 1. Continue work on React repo.
   - Bring in new features.
   - New design patterns.
   - https://github.com/Samagra-Development/uci-pwa
 
-### Expected Results
+#### Expected Results
 Bringing UCI + Notif interface towards completion
 
 | Category | Rating |
