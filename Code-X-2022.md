@@ -1,14 +1,8 @@
-Welcome to the main page for all Code-X 2022 related information.
+Welcome to the projects page. We encourage candidates to come up with their own project idea.
+Join our Slack Channel and stay tuned for updates.
 
-## Intro
-Code for GovTech (C4GT) is an online program focused on bringing new contributors into open source software development. Code-X Contributors work with Samagra-X on a 12+ week programming project under the guidance of mentors.
 
-## Interested in Application? - Getting Grip
-
-* If you are interested in an application - great! We encourage your application. So the question is how to get started with the topic, just a few points:
-* If you are interested in trying to make contributions, see out issues with the label [good first issue](https://github.com/Samagra-Development/Code-X). Maybe you could sort out the workflow and make a first pull request.
-
-## Mentors
+# Mentors
 
 Interested in becoming a mentor? Please reach out to us!
 
@@ -19,22 +13,34 @@ Interested in becoming a mentor? Please reach out to us!
 * [Radhay Anand](https://github.com/radhay-samagra)
 * [Charanpreet](https://github.com/charanpreet-samagra)
 
-## Topic Proposals
+
+***
+
+# Project Proposals
 
 Please edit this wiki/reach out to us to add more proposals for Code-X 2022.
 
-## Topic Proposals from 2022
-
+1. [Unified Communication Interface (UCI)](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#unified-communication-interface)
+1. [X-Admin](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#x-admin)
+1. [Unified Communication Interface (UCI)](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#unified-communication-interface)
+1. [Unified Communication Interface (UCI)](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#unified-communication-interface)
+1. [Unified Communication Interface (UCI)](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#unified-communication-interface)
+1. [Unified Communication Interface (UCI)](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#unified-communication-interface)
 1. [Unified Communication Interface (UCI)](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#unified-communication-interface)
 
-### Unified Communication Interface
+## Unified Communication Interface
 
-**Goal:** Bringing UCI + Notif interface towards completion
+### Brief Explanation
+The Unified Communications Interface (UCI) aims to democratize the use of different communication channels such as WhatsApp, Telegram, SMS, email and more for governance use cases through a standard configurable manner that is reusable and scalable across all governance use cases.
 
+### Features to be Implemented
 1. Continue work on React repo.
   - Bring in new features.
   - New design patterns.
   - https://github.com/Samagra-Development/uci-pwa
+
+### Expected Results
+Bringing UCI + Notif interface towards completion
 
 | Category | Rating |
 | :-- | :-- |
@@ -46,6 +52,41 @@ Please edit this wiki/reach out to us to add more proposals for Code-X 2022.
 | Possible mentors | Shruti, Chakshu |
 | Project size | 175 hour |
 
+
+## X Admin
+
+### Brief Explanation
+The Unified Communications Interface (UCI) aims to democratize the use of different communication channels such as WhatsApp, Telegram, SMS, email and more for governance use cases through a standard configurable manner that is reusable and scalable across all governance use cases.
+
+### Features to be Implemented
+1. Continue work on React repo.
+  - Bring in new features.
+  - New design patterns.
+  - https://github.com/Samagra-Development/uci-pwa
+
+### Expected Results
+Bringing UCI + Notif interface towards completion
+
+| Category | Rating |
+| :-- | :-- |
+| Low Hanging Fruit | - |
+| Risk/Exploratory | * |
+| Fun/Periphial | *** |
+| Core Development | ** |
+| Project Infrastructure | *** |
+| Possible mentors | Shruti, Chakshu |
+| Project size | 175 hour |
+
+
+***
+
+# Interested in Application? - Getting Grip
+
+* If you are interested in an application - great! We encourage your application. So the question is how to get started with the topic, just a few points:
+* If you are interested in trying to make contributions, see out issues with the label [good first issue](https://github.com/Samagra-Development/Code-X). Maybe you could sort out the workflow and make a first pull request.
+
+
+***
 
 # Code-X 2022 Meetings Table
 
