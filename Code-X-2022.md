@@ -72,6 +72,71 @@ The Unified Communications Interface (UCI) aims to democratize the use of differ
 
 ***
 
+## DOC Generator
+
+### Brief Explanation
+This DOC generator is a plugin-based service that will help in generating reports, docs, pdfs, from various data sources and in any required format and layout. The Design Doc can be found [here](https://docs.google.com/document/d/1aX9OL_LKnkAojXyfvYLjSxXoUnhlYMjVkO9Obr0Fh0E/edit)
+
+### Features to be Implemented
+1. Implementing a plugin for 
+    - Verifiable Credentials QR Code generation (similar to https://verify.cowin.gov.in/) from JWT encoded data.
+    - Google Docs as a output
+    - [PDF Make Plugin](http://pdfmake.org/#/)
+2. Implementing a Template and Doc Management admin that allows for the creation of templates and creating a pipeline for connecting it with a plugin.
+
+| Category | Rating |
+| :-- | :-- |
+| Low Hanging Fruit | - |
+| Risk/Exploratory | *** |
+| Core Development | ** |
+| Project Infrastructure | * |
+| Possible mentors | Radhay |
+| Project size | 350 hours (2 months fulltime) x 2 (One for each feature)|
+
+***
+
+## Admin for Sunbird RC
+
+### Brief Explanation
+[X-Admin](https://github.com/Samagra-Development/x-admin) an open-source, low-code framework to create internal admin tools for governance use cases. Sunbird RC is an open-source software framework for rapidly building electronic registries, enable atestation capabilities, and build verifiable credentialling with minimal effort. This project is aimed at creating an auto generted registry management tool.
+
+### Features to be Implemented
+1. AST Generation for Sunbird RC Config.
+2. Parser to auto generate code for X-Admin.
+
+| Category | Rating |
+| :-- | :-- |
+| Low Hanging Fruit | - |
+| Risk/Exploratory | *** |
+| Core Development | ** |
+| Project Infrastructure | * |
+| Possible mentors | Shruti, Chakshu |
+| Project size | 350 hours (2 months fulltime)|
+
+***
+
+## YAUS
+
+### Brief Explanation
+[YAUS](https://github.com/Samagra-Development/yaus) an open-source service for generating short URL. The end goal is to create a platform like https://branch.io/ for Government.
+
+### Features to be Implemented
+1. Link Manager (Admin) for YAUS. This will allow for a UI based generation of bulk links, managing liveness, and will show clicks for all links. This will include ACL based access to links based on Organization. 
+2. Speed improvements on the cache layer by tailoring Apollo Cache.
+3. Refactoring code from Fastify to NestJS Framework with Fastify.
+4. Implementing a JS SDK so that the functionality can be embedded in a microservice.
+
+| Category | Rating |
+| :-- | :-- |
+| Low Hanging Fruit | - |
+| Risk/Exploratory | *** |
+| Core Development | ** |
+| Project Infrastructure | * |
+| Possible mentors | Shruti, Chakshu |
+| Project size | 350 hours (2 months fulltime)|
+
+***
+
 # Interested in Application? - Getting Grip
 
 * If you are interested in an application - great! We encourage your application. So the question is how to get started with the topic, just a few points:
