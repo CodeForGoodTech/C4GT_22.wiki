@@ -20,10 +20,10 @@ Interested in becoming a mentor? Please reach out to us!
 
 Please edit this wiki/reach out to us to add more proposals for Code-X 2022.
 
-1. [UCI PWA](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#unified-communication-interface)
-2. [UCI Signal](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#x-admin)
+1. [UCI PWA](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#uci-pwa)
+2. [UCI Signal](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#uci-signal-integration)
 
-## Unified Communication Interface
+## UCI PWA
 
 #### Brief Explanation
 The Unified Communications Interface (UCI) aims to democratize the use of different communication channels such as WhatsApp, Telegram, SMS, email and more for governance use cases through a standard configurable manner that is reusable and scalable across all governance use cases.
@@ -48,7 +48,7 @@ Bringing UCI + Notif interface towards completion
 | Project size | 175 hour |
 
 
-## UCI - Signal Integration
+## UCI Signal Integration
 
 ### Brief Explanation
 The Unified Communications Interface (UCI) aims to democratize the use of different communication channels such as WhatsApp, Telegram, SMS, email and more for governance use cases through a standard configurable manner that is reusable and scalable across all governance use cases. Signal is an open source messaging platform. This project will enable UCI to use signal frontends as a message distribution frontend.
