@@ -47,6 +47,7 @@ Bringing UCI + Notif interface towards completion
 | Possible mentors | Shruti, Chakshu |
 | Project size | 175 hour |
 
+***
 
 ## UCI Signal Integration
 
