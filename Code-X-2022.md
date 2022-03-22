@@ -22,11 +22,11 @@ Please edit this wiki/reach out to us to add more proposals for Code-X 2022.
 
 1. [UCI PWA](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#uci-pwa)
 2. [UCI Signal](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#uci-signal-integration)
-3. [DOC Generator](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#uci-signal-integration)
-4. [Admin for Sunbird RC](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#uci-signal-integration)
-5. [YAUS](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#uci-signal-integration)
-6. [Govtech ML model deployment toolchain](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#uci-signal-integration)
-7. [OAuth2 Proxy - Provider Configuration for Fusionauth](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#uci-signal-integration)
+3. [DOC Generator](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#doc-generator)
+4. [Admin for Sunbird RC](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#admin-for-sunbird-rc)
+5. [YAUS](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#yaus)
+6. [Govtech ML model deployment toolchain](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#govtech-ml-model-deployment-toolchain)
+7. [OAuth2 Proxy - Provider Configuration for Fusionauth](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#oauth2-proxy---provider-configuration-for-fusionauth)
 
 ## UCI PWA
 
