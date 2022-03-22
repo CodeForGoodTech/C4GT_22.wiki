@@ -11,7 +11,7 @@ Interested in becoming a mentor? Please reach out to us!
 * [Shruti Agarwal](https://github.com/Shruti3004)
 * [Chakshu Gautam](https://github.com/ChakshuGautam)
 * [Radhay Anand](https://github.com/radhay-samagra)
-* [Charanpreet](https://github.com/charanpreet-samagra)
+* [Charanpreet Singh](https://github.com/charanpreet-samagra)
 
 
 ***
@@ -22,6 +22,11 @@ Please edit this wiki/reach out to us to add more proposals for Code-X 2022.
 
 1. [UCI PWA](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#uci-pwa)
 2. [UCI Signal](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#uci-signal-integration)
+3. [DOC Generator](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#uci-signal-integration)
+4. [Admin for Sunbird RC](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#uci-signal-integration)
+5. [YAUS](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#uci-signal-integration)
+6. [Govtech ML model deployment toolchain](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#uci-signal-integration)
+7. [OAuth2 Proxy - Provider Configuration for Fusionauth](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#uci-signal-integration)
 
 ## UCI PWA
 
