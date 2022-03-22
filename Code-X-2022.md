@@ -20,8 +20,8 @@ Interested in becoming a mentor? Please reach out to us!
 
 Please edit this wiki/reach out to us to add more proposals for Code-X 2022.
 
-1. [Unified Communication Interface (UCI)](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#unified-communication-interface)
-2. [X-Admin](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#x-admin)
+1. [UCI PWA](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#unified-communication-interface)
+2. [UCI Signal](https://github.com/Samagra-Development/Code-X/wiki/Code-X-2022#x-admin)
 
 ## Unified Communication Interface
 
