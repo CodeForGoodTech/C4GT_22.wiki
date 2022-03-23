@@ -41,6 +41,8 @@ The Unified Communications Interface (UCI) aims to democratize the use of differ
 #### Expected Results
 Bringing UCI + Notif interface towards completion
 
+@Shruti, add difficulty level, type of problem statement
+
 | Category | Rating |
 | :-- | :-- |
 | Low Hanging Fruit | - |
