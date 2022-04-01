@@ -8,7 +8,7 @@
       <li><a href="https://github.com/Samagra-Development/Code-X/wiki/Admin-for-Sunbird-RC">Admin for Sunbird RC</a></li>
       <li><a href="https://github.com/Samagra-Development/Code-X/wiki/YAUS">YAUS</a></li>
       <li><a href="https://github.com/Samagra-Development/Code-X/wiki/Govtech-ML-model-deployment-toolchain">Govtech ML model deployment toolchain</a></li>
-      <li><a href="https://github.com/Samagra-Development/Code-X/wiki/OAuth2-Proxy---Provider-Configuration-for-Fusionauth">OAuth2 Proxy - Provider Configuration for Fusionauth</a></li>
+      <li><a href="https://github.com/Samagra-Development/Code-X/wiki/OAuth2-Proxy---Provider-Configuration-for-Fusionauth">OAuth2 Proxy <> Fusionauth Config</a></li>
     </ul>
 
 ## Contacts
