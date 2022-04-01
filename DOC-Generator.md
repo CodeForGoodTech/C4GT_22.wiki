@@ -9,7 +9,7 @@ This DOC generator is a plugin-based service that will help in generating report
 2. Implementing a Template and Doc Management admin that allows for the creation of templates and creating a pipeline for connecting it with a plugin.
 
 ### Contribution Guide
-Repo: [DOC Generator](https://github.com/Samagra-Development/PDF-Package)
+- Repo: [DOC Generator](https://github.com/Samagra-Development/PDF-Package)
 - [Wiki](https://github.com/Samagra-Development/PDF-Package/wiki)
 - [Contibution]()
 ***
