@@ -13,6 +13,7 @@
 | Risk/Exploratory | *** |
 | Core Development | ** |
 | Project Infrastructure | * |
+| Skills | Javascript, Reactjs, Next JS |
 | Possible mentors | Shruti, Chakshu |
 | Project size | 350 hours (2 months fulltime)|
 
