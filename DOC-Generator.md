@@ -18,3 +18,5 @@ This DOC generator is a plugin-based service that will help in generating report
 | Project Infrastructure | * |
 | Possible mentors | Radhay |
 | Project size | 350 hours (2 months fulltime) x 2 (One for each feature)|
+
+***
