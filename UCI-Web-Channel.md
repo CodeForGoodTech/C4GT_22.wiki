@@ -3,11 +3,13 @@ The Unified Communications Interface (UCI) aims to democratize the use of differ
 
 ## Features to be Implemented
 1. Continue work on [PWA React repo](https://github.com/samagra-comms/uci-pwa), improving the UI of the Web Bot.
-  - Bring in new features
-  - New design patterns
+   - Sidebar with recent Chats similar to Whatsapp
+   - Chips as button to quick reply
+   - Location fetch and sharing
+   - File/media sharing
 
 ## Expected Results
-Bringing UCI + Notif interface towards completion
+Bringing UCI interface towards completion
 
 ## Repository Link
  - [UCI](https://github.com/samagra-comms/uci-pwa)
