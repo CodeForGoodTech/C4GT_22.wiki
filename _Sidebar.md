@@ -9,6 +9,7 @@
       <li><a href="https://github.com/Samagra-Development/Code-X/wiki/YAUS">YAUS</a></li>
       <li><a href="https://github.com/Samagra-Development/Code-X/wiki/Govtech-ML-model-deployment-toolchain">Govtech ML Deployment Toolchain</a></li>
       <li><a href="https://github.com/Samagra-Development/Code-X/wiki/OAuth2-Proxy---Provider-Configuration-for-Fusionauth">OAuth2 Proxy <> Fusionauth Config</a></li>
+      <li><a href="https://github.com/Samagra-Development/Code-X/wiki/Competency-Passbook">Competency Passbook</a></li>
     </ul>
 
 ## Contacts
