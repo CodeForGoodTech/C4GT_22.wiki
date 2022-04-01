@@ -23,5 +23,5 @@ Bringing UCI interface towards completion
 | Core Development | * |
 | Project Infrastructure | ** |
 | Skills | Javascript, Reactjs, Typescript, Web Socket |
-| Possible mentors | Shruti, Chakshu |
+| Possible mentors | [Shruti](https://github.com/Shruti3004), [Chakshu](https://github.com/ChakshuGautam) |
 | Project size | 175 hour |
