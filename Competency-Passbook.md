@@ -13,6 +13,8 @@ A competency ledger on a private blockchain network of schools for awarding badg
 #### Expected Results
 A Distributed web3 service to be able to create and distribute NFTs to the added network of contacts.
 
+#### Learning Path
+- Repo: [Competency Passbook](https://github.com/Samagra-Development/competency_passbook)
 
 | Category | Rating |
 | :-- | :-- |
