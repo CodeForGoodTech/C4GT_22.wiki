@@ -13,7 +13,7 @@ The Unified Communications Interface (UCI) aims to democratize the use of differ
 ## Expected Results
 Bringing UCI interface towards completion
 
-## Repository Link
+## Learning Paths
  - [UCI](https://github.com/samagra-comms/uci-pwa)
 
 | Category | Rating |
