@@ -1,3 +1,9 @@
+### Skills: 
+
+### Duration: 350 Hours
+
+### Difficulty: 
+
 ### Brief Explanation
 [YAUS](https://github.com/Samagra-Development/yaus) an open-source service for generating short URL. The end goal is to create a platform like https://branch.io/ for Government.
 
