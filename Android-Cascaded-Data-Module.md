@@ -1,5 +1,3 @@
-## Generic search based on cascaded data
-
 ### Brief Explanation
 The aim is to create an android library capable of enabling 2 features - 
 1. Nested/Cascaded drop downs
@@ -22,6 +20,6 @@ An example of a linear data object could be administrative units (District, Bloc
 | Core Development | ** |
 | Project Infrastructure | * |
 | Possible mentors | Charanpreet, Radhay |
-| Project size | 350 hours (2 months full-time)|
+| Project size | 200 hours (1 months full-time)|
 
 ***
