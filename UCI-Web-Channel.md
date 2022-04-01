@@ -10,9 +10,6 @@ The Unified Communications Interface (UCI) aims to democratize the use of differ
    - List as a dropdown
    - Cascaded Lists and Menus
 
-## Expected Results
-Bringing UCI interface towards completion
-
 ## Learning Paths
  - [UCI](https://github.com/samagra-comms/uci-pwa)
 
