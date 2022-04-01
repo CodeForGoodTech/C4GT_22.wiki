@@ -14,6 +14,7 @@ This Doc generator is a plugin-based service that will help in generating report
 | Risk/Exploratory | *** |
 | Core Development | ** |
 | Project Infrastructure | * |
+| Skills | Javascript, Reactjs, Typescript, Web Socket |
 | Possible mentors | Radhay |
 | Project size | 350 hours (2 months fulltime) x 2 (One for each feature)|
 
