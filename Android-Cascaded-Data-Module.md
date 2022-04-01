@@ -20,6 +20,7 @@ An example of a linear data object could be administrative units (District, Bloc
 | Core Development | ** |
 | Project Infrastructure | * |
 | Possible mentors | Charanpreet, Radhay |
+| Skills | Java, Android(Java/Kotlin) |
 | Project size | 200 hours (1 months full-time)|
 
 ***
