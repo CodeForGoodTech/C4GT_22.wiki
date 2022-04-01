@@ -7,6 +7,8 @@ The Unified Communications Interface (UCI) aims to democratize the use of differ
    - Chips as button to quick reply
    - Location fetch and sharing
    - File/media sharing
+   - List as a dropdown
+   - Cascaded Lists and Menus
 
 ## Expected Results
 Bringing UCI interface towards completion
