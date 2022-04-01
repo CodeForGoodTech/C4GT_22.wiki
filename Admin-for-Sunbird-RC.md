@@ -7,9 +7,6 @@
 3. Managing entities inside registry using config.
 4. Implementing entities based dashboards.
 
-## Expected Results
-Ability to manage entities in the Sunbird registery.
-
 ## Learning Paths
 * [X-admin](https://github.com/Samagra-Development/x-admin)
 
