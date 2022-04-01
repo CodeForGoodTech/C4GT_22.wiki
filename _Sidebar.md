@@ -1,5 +1,3 @@
-## Getting Started
-
 ## Code-X Ideas List
 <ul>
   <li>[[Code-X 2022]]
