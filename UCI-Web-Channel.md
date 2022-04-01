@@ -1,5 +1,3 @@
-## UCI PWA
-
 #### Brief Explanation
 The Unified Communications Interface (UCI) aims to democratize the use of different communication channels such as WhatsApp, Telegram, SMS, email and more for governance use cases through a standard configurable manner that is reusable and scalable across all governance use cases.
 
