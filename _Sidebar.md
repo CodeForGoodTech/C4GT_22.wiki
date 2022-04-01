@@ -2,7 +2,7 @@
 <ul>
   <li>[[Code-X 2022]]
     <ul>
-      <li><a href="https://github.com/Samagra-Development/Code-X/wiki/UCI-PWA">UCI PWA</a></li>
+      <li><a href="https://github.com/Samagra-Development/Code-X/wiki/UCI-PWA">UCI Web Channel</a></li>
       <li><a href="https://github.com/Samagra-Development/Code-X/wiki/UCI-Signal-Integration">UCI Signal</a></li>
       <li><a href="https://github.com/Samagra-Development/Code-X/wiki/DOC-Generator">DOC Generator</a></li>
       <li><a href="https://github.com/Samagra-Development/Code-X/wiki/Admin-for-Sunbird-RC">Admin for Sunbird RC</a></li>
