@@ -1,5 +1,3 @@
-## Govtech ML model deployment toolchain
-
 ### Brief Explanation
 Datagov is aimed at enabling ... <to be filled>. Datagov also allows for creation of ML Models based on the underlying data. This project aims at the deployment of those to existing projects. You will be closely working with all the existing project to figure out their CI/CD pipelines and how to deploy the models with/without app updates.
 
