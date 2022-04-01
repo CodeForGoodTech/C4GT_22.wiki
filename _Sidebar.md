@@ -11,7 +11,7 @@
       <li><a href="https://github.com/Samagra-Development/Code-X/wiki/OAuth2-Proxy---Provider-Configuration-for-Fusionauth">OAuth2 Proxy <> Fusionauth Config</a></li>
       <li><a href="https://github.com/Samagra-Development/Code-X/wiki/Competency-Passbook">Competency Passbook</a></li>
       <li><a href="https://github.com/Samagra-Development/Code-X/wiki/UCI---DX-Improvements">UCI DX Improvements</a></li>
-      <li><a href="https://github.com/Samagra-Development/Code-X/wiki/Temporal-Workflows">Temporal Workflows</a><li>
+      <li><a href="https://github.com/Samagra-Development/Code-X/wiki/Temporal-Workflows">Temporal Workflows</a></li>
     </ul>
 
 ## Contacts
