@@ -1,5 +1,3 @@
-## Admin for Sunbird RC
-
 ## Brief Explanation
 [X-Admin](https://github.com/Samagra-Development/x-admin) an open-source, low-code framework to create internal admin tools for governance use cases. [Sunbird RC](https://docs.sunbirdrc.dev/) is an open-source software framework for rapidly building electronic registries, enable attestation capabilities, and build verifiable credentialing with minimal effort. This project is aimed at creating an auto generated registry management tool.
 
@@ -8,7 +6,7 @@
 2. Parser to auto generate code for X-Admin.
 
 ## Repository Links
-
+* [X-admin](https://github.com/Samagra-Development/x-admin)
 
 | Category | Rating |
 | :-- | :-- |
