@@ -19,7 +19,7 @@
 | Core Development | ** |
 | Project Infrastructure | * |
 | Skills | Typescript, React |
-| Possible mentors | Shruti, Chakshu |
+| Possible mentors | [Shruti](https://github.com/Shruti3004), [Chakshu](https://github.com/ChakshuGautam) |
 | Project size | 350 hours (2 months fulltime)|
 
 ***
