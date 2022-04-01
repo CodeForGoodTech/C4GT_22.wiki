@@ -9,12 +9,15 @@ The Unified Communications Interface (UCI) aims to democratize the use of differ
 ### Expected Results
 Bringing UCI + Notif interface towards completion
 
+### Repository Link
+[UCI](https://github.com/samagra-comms/uci-pwa)
+
 | Category | Rating |
 | :-- | :-- |
 | Low Hanging Fruit | *** |
 | Risk/Exploratory | * |
 | Core Development | * |
 | Project Infrastructure | ** |
-| Skills | Javascript, Reactjs, Web Socket |
+| Skills | Javascript, Reactjs, Typescript, Web Socket |
 | Possible mentors | Shruti, Chakshu |
 | Project size | 175 hour |
