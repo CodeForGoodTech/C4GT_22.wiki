@@ -12,6 +12,7 @@
       <li><a href="https://github.com/Samagra-Development/Code-X/wiki/Competency-Passbook">Competency Passbook</a></li>
       <li><a href="https://github.com/Samagra-Development/Code-X/wiki/UCI---DX-Improvements">UCI DX Improvements</a></li>
       <li><a href="https://github.com/Samagra-Development/Code-X/wiki/Temporal-Workflows">Temporal Workflows</a></li>
+      <li><a href="https://github.com/Samagra-Development/Code-X/wiki/Android-Search-Module-based-on-cascaded-data">Android Search Module</a></li>
     </ul>
 
 ## Contacts
