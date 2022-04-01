@@ -3,7 +3,7 @@
   <li>[[Code-X 2022]]
     <ul>
       <li><a href="https://github.com/Samagra-Development/Code-X/wiki/UCI-Web-Channel">UCI Web Channel</a></li>
-      <li><a href="https://github.com/Samagra-Development/Code-X/wiki/DOC-Generator">DOC Generator</a></li>
+      <li><a href="https://github.com/Samagra-Development/Code-X/wiki/DOC-Generator">Doc Generator</a></li>
       <li><a href="https://github.com/Samagra-Development/Code-X/wiki/Admin-for-Sunbird-RC">Admin for Sunbird RC</a></li>
       <li><a href="https://github.com/Samagra-Development/Code-X/wiki/YAUS">YAUS</a></li>
       <li><a href="https://github.com/Samagra-Development/Code-X/wiki/OAuth2-Proxy----Fusionauth-Config">OAuth2 Proxy <> Fusionauth Config</a></li>
