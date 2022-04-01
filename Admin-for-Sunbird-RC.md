@@ -10,7 +10,7 @@
 ## Expected Results
 Ability to manage entities in the Sunbird registery.
 
-## Repository Link
+## Learning Paths
 * [X-admin](https://github.com/Samagra-Development/x-admin)
 
 | Category | Rating |
