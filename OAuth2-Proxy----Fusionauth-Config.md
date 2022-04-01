@@ -21,6 +21,7 @@ Why? Adding FusionAuth as a provider will enable all Govtech products to not inc
 | Core Development | ** |
 | Project Infrastructure | * |
 | Possible mentors | Chakshu |
+| Skills | Oauth2 - OIDC |
 | Project size | 350 hours (2 months fulltime)|
 
 ***
