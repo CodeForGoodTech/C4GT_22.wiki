@@ -1,0 +1,25 @@
+## Competency Passbook
+
+#### Brief Explanation
+A competency ledger on a private blockchain network of schools for awarding badges and certificates to students can remain decentralized in the private blockchain network of schools and will always be one source of truth for authenticity.
+
+#### Features to be Implemented
+1. - Use Web3 SDK/APIs to be able to communicate with any blockchain networks
+   - Persist transactions on the network
+   - Implement transaction logic on successful mining
+
+#### Expected Results
+A Distributed web3 service to be able to create and distribute NFTs to the added network of contacts.
+
+
+| Category | Rating |
+| :-- | :-- |
+| Low Hanging Fruit | - |
+| Risk/Exploratory | ** |
+| Fun/Periphial | ** |
+| Core Development | ** |
+| Project Infrastructure | *** |
+| Possible mentors | Radhay |
+| Project size | 175 hour |
+
+***
