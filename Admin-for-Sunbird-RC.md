@@ -4,6 +4,8 @@
 ## Features to be Implemented
 1. AST Generation for Sunbird RC Config.
 2. Parser to auto generate code for X-Admin.
+3. Managing entities inside registry using config.
+4. Implementing entities based dashboards.
 
 ## Expected Results
 Ability to manage entities in the Sunbird registery.
@@ -17,7 +19,7 @@ Ability to manage entities in the Sunbird registery.
 | Risk/Exploratory | *** |
 | Core Development | ** |
 | Project Infrastructure | * |
-| Skills | Javascript, Reactjs, Next JS |
+| Skills | Javascript, Reactjs, NextJS |
 | Possible mentors | [Shruti](https://github.com/Shruti3004), [Chakshu](https://github.com/ChakshuGautam) |
 | Project size | 350 hours (2 months fulltime)|
 
