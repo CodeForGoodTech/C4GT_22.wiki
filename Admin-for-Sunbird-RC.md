@@ -5,6 +5,9 @@
 1. AST Generation for Sunbird RC Config.
 2. Parser to auto generate code for X-Admin.
 
+## Expected Results
+Bringing UCI interface towards completion
+
 ## Repository Link
 * [X-admin](https://github.com/Samagra-Development/x-admin)
 
@@ -15,7 +18,7 @@
 | Core Development | ** |
 | Project Infrastructure | * |
 | Skills | Javascript, Reactjs, Next JS |
-| Possible mentors | Shruti, Chakshu |
+| Possible mentors | [Shruti](https://github.com/Shruti3004), Chakshu |
 | Project size | 350 hours (2 months fulltime)|
 
 ***
