@@ -1,5 +1,5 @@
 ## Brief Explanation
-The Unified Communications Interface (UCI) aims to democratize the use of different communication channels such as WhatsApp, Telegram, SMS, email and more for governance use cases through a standard configurable manner that is reusable and scalable across all governance use cases.
+The Unified Communications Interface (UCI) aims to democratize the use of different communication channels such as WhatsApp, Telegram, SMS, email and more for governance use cases through a standard configurable manner that is reusable and scalable across all governance use cases. The goal of this project is to provide the interface to UCI, which is currently integrated with WhatsApp, with Gupshup Provider.
 
 ## Features to be Implemented
 1. Improving the UI of the Web Bot.
