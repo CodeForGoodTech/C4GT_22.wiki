@@ -6,7 +6,7 @@
 2. Parser to auto generate code for X-Admin.
 
 ## Expected Results
-Bringing UCI interface towards completion
+Ability to manage entities in the Sunbird registery.
 
 ## Repository Link
 * [X-admin](https://github.com/Samagra-Development/x-admin)
@@ -18,7 +18,7 @@ Bringing UCI interface towards completion
 | Core Development | ** |
 | Project Infrastructure | * |
 | Skills | Javascript, Reactjs, Next JS |
-| Possible mentors | [Shruti](https://github.com/Shruti3004), Chakshu |
+| Possible mentors | [Shruti](https://github.com/Shruti3004), [Chakshu](https://github.com/ChakshuGautam) |
 | Project size | 350 hours (2 months fulltime)|
 
 ***
