@@ -1,9 +1,3 @@
-### Skills: 
-
-### Duration: 350 Hours
-
-### Difficulty: 
-
 ### Brief Explanation
 [YAUS](https://github.com/Samagra-Development/yaus) an open-source service for generating short URL. The end goal is to create a platform like https://branch.io/ for Government.
 
@@ -14,8 +8,9 @@
 4. Implementing a JS SDK so that the functionality can be embedded in a microservice.
 
 ### Learning Paths
+1. [YAUS](https://github.com/Samagra-Development/yaus)
 
-
+***
 
 | Category | Rating |
 | :-- | :-- |
@@ -23,6 +18,7 @@
 | Risk/Exploratory | *** |
 | Core Development | ** |
 | Project Infrastructure | * |
+| Skills | Typescript, React |
 | Possible mentors | Shruti, Chakshu |
 | Project size | 350 hours (2 months fulltime)|
 
