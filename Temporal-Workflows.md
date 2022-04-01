@@ -12,7 +12,7 @@ Implementing a Restful service for creating workflows for Student Registration, 
 Able to create a REST wrapper for a workflow and able to control workflow outcomes with signals and demonstrate fault tolerance of the service.
 
 
-#### Contribution Guide
+#### Learning Path
 - Repo: [Temporal](https://github.com/radhay-samagra/temporal), [Workflow Manager](https://github.com/Samagra-Development/workflow-manager)
 - [Wiki]()
 - [Designs/Discussions](https://github.com/Samagra-Development/workflow-manager/discussions/1)
@@ -26,8 +26,7 @@ Able to create a REST wrapper for a workflow and able to control workflow outcom
 | Core Development | *** |
 | Project Infrastructure | ** |
 | Possible mentors | Radhay |
-| Skills | Backend Language: Python, JS; Familiarity with blockchain, smart contracts, Web3 concepts, databases, REST; 
-           Frontend: React/Angular/JS/Html/Css |
+| Skills | Backend Language: Python, JS; Familiarity with blockchain, smart contracts, Web3 concepts, databases, REST; Frontend: React/Angular/JS/Html/Css |
 | Project size | 175 hour |
 
 ***
