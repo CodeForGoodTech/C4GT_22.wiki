@@ -5,12 +5,20 @@ Implementing a Restful service for creating workflows for Student Registration, 
 
 #### Features to be Implemented
 1. - REST/gRPC wrapper for a workflow and able to control workflow outcomes with signals
-   - Interactive UI for getting all the information about the student's current state in the flow 
+   - Interactive UI for getting all the information about the components current state in the flow 
    - Demonstrating fault tolerance of the service
 
 #### Expected Results
 Able to create a REST wrapper for a workflow and able to control workflow outcomes with signals and demonstrate fault tolerance of the service.
 
+#### Skills
+Backend Language: Python, JS; Familiarity with blockchain, smart contracts, Web3 concepts, databases, REST; 
+Frontend: React/Angular/JS/Html/Css
+
+#### Contribution Guide
+Repo: [Temporal](https://github.com/radhay-samagra/temporal)
+- [Wiki]()
+- [Contribution]()
 
 | Category | Rating |
 | :-- | :-- |
