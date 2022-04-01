@@ -5,7 +5,7 @@
 1. AST Generation for Sunbird RC Config.
 2. Parser to auto generate code for X-Admin.
 
-## Repository Links
+## Repository Link
 * [X-admin](https://github.com/Samagra-Development/x-admin)
 
 | Category | Rating |
