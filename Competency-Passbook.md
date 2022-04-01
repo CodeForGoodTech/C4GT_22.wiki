@@ -22,8 +22,7 @@ A Distributed web3 service to be able to create and distribute NFTs to the added
 | Core Development | ** |
 | Project Infrastructure | *** |
 | Possible mentors | Radhay |
-|Skills | Backend: Python/Java/Go/Php;
-          Concepts: Workflows, SDKs, gRPC basic concepts, Rest Apis, SQL/NoSQL databases. |
+|Skills | Backend: Python/Java/Go/Php; Concepts: Workflows, SDKs, gRPC basic concepts, Rest Apis, SQL/NoSQL databases. |
 | Project size | 175 hour |
 
 ***
