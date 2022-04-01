@@ -14,9 +14,6 @@ Able to create a REST wrapper for a workflow and able to control workflow outcom
 
 #### Learning Path
 - Repo: [Temporal](https://github.com/radhay-samagra/temporal), [Workflow Manager](https://github.com/Samagra-Development/workflow-manager)
-- [Wiki]()
-- [Designs/Discussions](https://github.com/Samagra-Development/workflow-manager/discussions/1)
-- [Contribution]()
 
 | Category | Rating |
 | :-- | :-- |
