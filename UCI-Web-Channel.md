@@ -22,3 +22,7 @@ Bringing UCI + Notif interface towards completion
 | Project size | 175 hour |
 
 ***
+
+To-Do
+1. Add Web channel description and currrent capabilities (pointers)
+2. Features to be implemented to be made more specific
