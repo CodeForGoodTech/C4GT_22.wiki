@@ -13,20 +13,18 @@ Interested in becoming a mentor? Please reach out to us!
 * [Radhay Anand](https://github.com/radhay-samagra)
 * [Charanpreet Singh](https://github.com/charanpreet-samagra)
 
-
 ***
 
 # Project Proposals
 
 Please edit this wiki/reach out to us to add more proposals for Code-X 2022.
 
-1. [UCI PWA](https://github.com/Samagra-Development/Code-X/wiki/UCI-PWA)
-2. [UCI Signal](https://github.com/Samagra-Development/Code-X/wiki/UCI-Signal-Integration)
-3. [DOC Generator](https://github.com/Samagra-Development/Code-X/wiki/DOC-Generator)
-4. [Admin for Sunbird RC](https://github.com/Samagra-Development/Code-X/wiki/Admin-for-Sunbird-RC)
-5. [YAUS](https://github.com/Samagra-Development/Code-X/wiki/YAUS)
-6. [Govtech ML model deployment toolchain](https://github.com/Samagra-Development/Code-X/wiki/Govtech-ML-model-deployment-toolchain)
-7. [OAuth2 Proxy - Provider Configuration for Fusionauth](https://github.com/Samagra-Development/Code-X/wiki/OAuth2-Proxy---Provider-Configuration-for-Fusionauth)
+1. [UCI Web Channel](https://github.com/Samagra-Development/Code-X/wiki/UCI-PWA)
+2. [DOC Generator](https://github.com/Samagra-Development/Code-X/wiki/DOC-Generator)
+3. [Admin for Sunbird RC](https://github.com/Samagra-Development/Code-X/wiki/Admin-for-Sunbird-RC)
+4. [YAUS](https://github.com/Samagra-Development/Code-X/wiki/YAUS)
+5. [Govtech ML model deployment toolchain](https://github.com/Samagra-Development/Code-X/wiki/Govtech-ML-model-deployment-toolchain)
+6. [OAuth2 Proxy - Provider Configuration for Fusionauth](https://github.com/Samagra-Development/Code-X/wiki/OAuth2-Proxy---Provider-Configuration-for-Fusionauth)
 
 ***
 # Terminolgies
