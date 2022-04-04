@@ -28,6 +28,17 @@ Please edit this wiki/reach out to us to add more proposals for Code-X 2022.
 6. [Govtech ML model deployment toolchain](https://github.com/Samagra-Development/Code-X/wiki/Govtech-ML-model-deployment-toolchain)
 7. [OAuth2 Proxy - Provider Configuration for Fusionauth](https://github.com/Samagra-Development/Code-X/wiki/OAuth2-Proxy---Provider-Configuration-for-Fusionauth)
 
+***
+# Terminolgies
+
+| Category | Description |
+| :-- | :-- |
+| Low Hanging Fruit | Describes the difficulty level of the project |
+| Risk/Exploratory | Describes the risk factor of the project |
+| Core Development | Describes how much core backend development is required |
+
+*Note: Rating is out of 3 stars*
+***
 
 # Interested in Application? - Getting Grip
 
