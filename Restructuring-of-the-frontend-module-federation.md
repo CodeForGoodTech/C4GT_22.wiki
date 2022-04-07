@@ -25,5 +25,5 @@ The goal of this project is to enhance and upgrade a custom web channel for UCI,
 | Risk/Exploratory | * |
 | Core Development | * |
 | Skills | Javascript, Reactjs, Typescript, Web Socket |
-| Possible mentors | [Shruti](https://github.com/Shruti3004), [Chakshu](https://github.com/ChakshuGautam) |
+| Possible mentors | Ashwin, Parth, Arun |
 | Project size | 350 hour |
