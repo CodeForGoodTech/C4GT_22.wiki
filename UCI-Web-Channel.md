@@ -12,6 +12,8 @@ The goal of this project is to enhance and upgrade a custom web channel for UCI,
    - Location fetch and sharing
    - File/media sharing
    - List (cascaded and multi-select) as a dropdown
+   - List (cascaded and multi-select) as a dropdown
+   - List (cascaded and multi-select) as a dropdown
 
 ## Learning Path
  - [UCI](https://github.com/samagra-comms/uci-pwa)
