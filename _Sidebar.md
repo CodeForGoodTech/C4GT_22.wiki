@@ -1,6 +1,6 @@
 ## Code-X Ideas List
 <ul>
-  <li>[[Code-X 2022]]
+  <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Code-for-GovTech">Code for GovTech</a></li>
     <ul>
       <li><a href="https://github.com/Samagra-Development/Code-X/wiki/UCI-Web-Channel">UCI Web Channel</a></li>
       <li><a href="https://github.com/Samagra-Development/Code-X/wiki/DOC-Generator">Doc Generator</a></li>
