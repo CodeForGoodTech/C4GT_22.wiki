@@ -13,7 +13,7 @@ The goal of this project is to enhance and upgrade a custom web channel for UCI,
    - File/media sharing
    - List (cascaded and multi-select) as a dropdown
 
-## Learning Paths
+## Learning Path
  - [UCI](https://github.com/samagra-comms/uci-pwa)
 
 | Category | Rating |
