@@ -15,7 +15,7 @@ An example of a linear data object could be administrative units (District, Bloc
 
 | Category | Rating |
 | :-- | :-- |
-| Low Hanging Fruit | - |
+| Difficulty | - |
 | Risk/Exploratory | *** |
 | Core Development | ** |
 | Project Infrastructure | * |
