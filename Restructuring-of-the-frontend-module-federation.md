@@ -24,6 +24,6 @@ The goal of this project is to enhance and upgrade a custom web channel for UCI,
 | Difficulty | ** |
 | Risk/Exploratory | * |
 | Core Development | * |
-| Skills | Javascript, Reactjs, Typescript, Web Socket |
+| Skills | Javascript, Reactjs, Typescript, Module Federation |
 | Possible mentors | Ashwin, Parth, Arun |
 | Project size | 350 hour |
