@@ -31,7 +31,7 @@ Please edit this wiki/reach out to us to add more proposals for Code-X 2022.
 
 | Category | Description |
 | :-- | :-- |
-| Low Hanging Fruit | Describes the difficulty level of the project |
+| Difficulty | Describes the difficulty level of the project |
 | Risk/Exploratory | Describes the risk factor of the project |
 | Core Development | Describes how much core backend development is required |
 | Skills | Tech Stack required for the project |
