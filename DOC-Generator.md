@@ -14,7 +14,7 @@ This DOC generator is a plugin-based service that will help in generating report
 
 | Category | Rating |
 | :-- | :-- |
-| Low Hanging Fruit | - |
+| Difficulty | - |
 | Risk/Exploratory | *** |
 | Core Development | ** |
 | Project Infrastructure | * |
