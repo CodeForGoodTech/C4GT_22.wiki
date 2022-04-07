@@ -18,9 +18,8 @@ A Distributed web3 service to be able to create and distribute NFTs to the added
 
 | Category | Rating |
 | :-- | :-- |
-| Low Hanging Fruit | - |
+| Difficulty | - |
 | Risk/Exploratory | ** |
-| Fun/Periphial | ** |
 | Core Development | ** |
 | Project Infrastructure | *** |
 | Possible mentors | Radhay |
