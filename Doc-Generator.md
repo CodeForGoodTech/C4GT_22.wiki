@@ -1,4 +1,6 @@
-### Brief Explanation
+### GovTech Context
+
+### Product Explanation
 This DOC generator is a plugin-based service that will help in generating reports, docs, pdfs, from various data sources and in any required format and layout. The Design Doc can be found [here](https://docs.google.com/document/d/1aX9OL_LKnkAojXyfvYLjSxXoUnhlYMjVkO9Obr0Fh0E/edit).
 
 ### Features to be Implemented
@@ -8,7 +10,7 @@ This DOC generator is a plugin-based service that will help in generating report
     - [PDF Make Plugin](http://pdfmake.org/#/)
 2. Implementing a Template and Doc Management admin that allows for the creation of templates and creating a pipeline for connecting it with a plugin.
 
-### Leanring Path
+### Learning Path
 - Repo: [DOC Generator](https://github.com/Samagra-Development/PDF-Package)
 ***
 
