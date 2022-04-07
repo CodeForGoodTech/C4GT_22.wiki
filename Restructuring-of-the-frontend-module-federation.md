@@ -21,7 +21,7 @@ The goal of this project is to enhance and upgrade a custom web channel for UCI,
 
 | Category | Rating |
 | :-- | :-- |
-| Low Hanging Fruit | *** |
+| Difficulty | ** |
 | Risk/Exploratory | * |
 | Core Development | * |
 | Skills | Javascript, Reactjs, Typescript, Web Socket |
