@@ -7,8 +7,8 @@
 3. Refactoring code from Fastify to NestJS Framework with Fastify.
 4. Implementing a JS SDK so that the functionality can be embedded in a microservice.
 
-## Learning Paths
-1. [YAUS](https://github.com/Samagra-Development/yaus)
+## Learning Path
+* [YAUS](https://github.com/Samagra-Development/yaus)
 
 ***
 
