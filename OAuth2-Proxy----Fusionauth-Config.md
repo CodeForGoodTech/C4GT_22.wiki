@@ -16,7 +16,7 @@ Why? Adding FusionAuth as a provider will enable all Govtech products to not inc
 
 | Category | Rating |
 | :-- | :-- |
-| Low Hanging Fruit | - |
+| Difficulty | - |
 | Risk/Exploratory | *** |
 | Core Development | ** |
 | Project Infrastructure | * |
