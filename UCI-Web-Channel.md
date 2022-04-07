@@ -23,7 +23,7 @@ The Unified Communications Interface (UCI) aims to democratize the use of differ
 
 | Category | Rating |
 | :-- | :-- |
-| Low Hanging Fruit | *** |
+| Difficulty | *** |
 | Risk/Exploratory | * |
 | Core Development | * |
 | Skills | Javascript, Reactjs, Typescript, Web Socket |
