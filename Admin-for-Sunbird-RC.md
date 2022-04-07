@@ -7,7 +7,7 @@
 3. Managing entities inside registry using config.
 4. Implementing entities based dashboards.
 
-## Learning Paths
+## Learning Path
 * [X-admin](https://github.com/Samagra-Development/x-admin)
 
 | Category | Rating |
