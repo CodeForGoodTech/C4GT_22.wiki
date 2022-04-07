@@ -4,7 +4,7 @@ Everyone needs nudges to get something done - whether it is a student prepping f
 ## Product Explanation
 UCI is an open source platform that enables exactly this - a configurable platform to enable personalised chatbot communication across channels such as WhatsApp, Telegram, SMS, email and more. With UCI you can plugin any federated set of users, any micro experience generating transformers and any distribution channel adapters.
 
-## Features to be Implemented
+## Restructring of the frontend module federation
 The goal of this project is to enhance and upgrade a custom web channel for UCI, from a PoC to a production ready channel -
 1. Improving the UI of the Web Bot.
    - Sidebar with recent chats similar to WhatsApp
