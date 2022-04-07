@@ -17,9 +17,8 @@ Able to create a REST wrapper for a workflow and able to control workflow outcom
 
 | Category | Rating |
 | :-- | :-- |
-| Low Hanging Fruit | - |
+| Difficulty | - |
 | Risk/Exploratory | ** |
-| Fun/Periphial | ** |
 | Core Development | *** |
 | Project Infrastructure | ** |
 | Possible mentors | Radhay |
