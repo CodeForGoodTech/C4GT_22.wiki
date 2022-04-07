@@ -1,18 +1,13 @@
-## Context
-Everyone needs nudges to get something done - whether it is a student prepping for a school examination or a district official assessing state of education in their district or a youngster looking for a job.
+## GovTech Context
+Everyone needs nudges to get something done - whether it is a student prepping for a school examination or a district official assessing state of education in their district or a youngster looking for a job and there are about 20lakh+ students, 40lakh+ unemployed youth and roughly 2lakh government officers in Haryana alone. Imagine the scale of these users across the entire country and globally. 
 
-UCI is an open source platform to create personalised nudges and micro experiences in the form of quick actions or conversations for end users. With UCI you can plugin any federated set of users, any micro experience generating transformers and any distribution channel adapters.
-
-So what are you waiting for, connect with the UCI platform today and energise your end users with personalized nudges and delightful micro-experiences!
-
-## Brief Explanation
-Unified Communications Interface (UCI) aims to democratize the use of different communication channels such as WhatsApp, Telegram, SMS, email and more for governance use cases through a standard configurable manner that is reusable and scalable across all governance use cases. 
-
-The goal of this project is to provide the custom interface to UCI, which is currently implemented on WhatsApp as a client, with Gupshup Provider.
+## Product Explanation
+UCI is an open source platform that enables exactly this - a configurable platform to enable personalised chatbot communication across channels such as WhatsApp, Telegram, SMS, email and more. With UCI you can plugin any federated set of users, any micro experience generating transformers and any distribution channel adapters.
 
 ## Features to be Implemented
+The goal of this project is to upgrade a custom web channel for UCI from a PoC to a production ready channel -
 1. Improving the UI of the Web Bot.
-   - Sidebar with recent Chats similar to Whatsapp
+   - Sidebar with recent Chats similar to WhatsApp
    - Chips as button to quick reply
    - Location fetch and sharing
    - File/media sharing
