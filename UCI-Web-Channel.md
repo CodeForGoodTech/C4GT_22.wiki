@@ -7,12 +7,11 @@ UCI is an open source platform that enables exactly this - a configurable platfo
 ## Features to be Implemented
 The goal of this project is to enhance and upgrade a custom web channel for UCI, from a PoC to a production ready channel -
 1. Improving the UI of the Web Bot.
-   - Sidebar with recent Chats similar to WhatsApp
+   - Sidebar with recent chats similar to WhatsApp
    - Chips as button to quick reply
    - Location fetch and sharing
    - File/media sharing
-   - List as a dropdown
-   - Cascaded Lists and Menus
+   - List (cascaded and multi-select) as a dropdown
 
 ## Learning Paths
  - [UCI](https://github.com/samagra-comms/uci-pwa)
