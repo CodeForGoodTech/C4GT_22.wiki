@@ -12,9 +12,9 @@ The goal of this project is to enhance and upgrade a custom web channel for UCI,
    - Location fetch and sharing
    - File/media sharing
    - List (cascaded and multi-select) as a dropdown
-   - Persistence of Messages
-   - Fetching Older Messages
-2. Authentication
+2. Persistence of Messages
+3. Fetching Older Messages
+4. Authentication
 
 ## Learning Path
  - [UCI](https://github.com/samagra-comms/uci-pwa)
