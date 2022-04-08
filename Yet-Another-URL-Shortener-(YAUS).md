@@ -1,10 +1,11 @@
 ## GovTech Context
-Each government entity needs access to a database of relevant users and beneficiaries - Education department needs to engage with students and teachers, Agriculture department would engage with farmers and so on and so forth. Given the scale of these users i.e. in education sector alone there are more than 9.6 million teachers and 264 million children in India, it is important to store and manage this data properly to ensure ownership, privacy and security. 
+Across sectors, citizens engage with multiple types of links (URLs) on a frequent basis - whether its students accessing online learning content, unemployed youth sharing resumes with recruiters, government administrators seeking inputs from subordinates through a survey, the list goes on and on. It is important to shorten, customise and track these links for enhanced user centricity and therefore usage. 
 
 ## Product Explanation
-[YAUS](https://github.com/Samagra-Development/yaus) an open-source service for generating short URL. The end goal is to create a platform like https://branch.io/ for Government.
+[YAUS](https://github.com/Samagra-Development/yaus) is an open-source service for generating shortened URLs
 
 ## Features to be Implemented
+The end goal is to create a platform like https://branch.io/ for Government
 1. Link Manager (Admin) for YAUS. This will allow for a UI based generation of bulk links, managing liveness, and will show clicks for all links. This will include ACL based access to links based on Organization. 
 2. Speed improvements on the cache layer by tailoring Apollo Cache.
 3. Refactoring code from Fastify to NestJS Framework with Fastify.
