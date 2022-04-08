@@ -14,7 +14,7 @@
     </ul>
 
 ## Mentors
-- <a href="https://github.com/Samagra-Development/C4GT/wiki/Mentor-Guidelines">Guidelines</a>
+- <a href="https://github.com/Samagra-Development/C4GT/wiki/What-makes-a-Good-Mentor%3F">What makes a good mentor?</a>
 
 ## Contacts
 - [Contact and Information](admin@samagragovernance.in)
