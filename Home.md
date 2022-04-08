@@ -17,8 +17,6 @@ Interested in becoming a mentor? Please reach out to us!
 * [Radhay Anand](https://github.com/radhay-samagra)
 * [Charanpreet Singh](https://github.com/charanpreet-samagra)
 
-***
-
 # Project Proposals
 
 Please edit this wiki/reach out to us to add more proposals for Code-X 2022.
@@ -30,8 +28,7 @@ Please edit this wiki/reach out to us to add more proposals for Code-X 2022.
 5. [Govtech ML model deployment toolchain](https://github.com/Samagra-Development/Code-X/wiki/Govtech-ML-model-deployment-toolchain)
 6. [OAuth2 Proxy - Provider Configuration for Fusionauth](https://github.com/Samagra-Development/Code-X/wiki/OAuth2-Proxy---Provider-Configuration-for-Fusionauth)
 
-***
-# Terminolgies
+# Terminologies
 
 | Category | Description |
 | :-- | :-- |
@@ -41,14 +38,11 @@ Please edit this wiki/reach out to us to add more proposals for Code-X 2022.
 | Skills | Tech Stack required for the project |
 
 *Note: Rating is out of 3 stars*
-***
 
 # Interested in Application? - Getting Grip
 
 * If you are interested in an application - great! We encourage your application. So the question is how to get started with the topic, just a few points:
 * If you are interested in trying to make contributions, see out issues with the label [good first issue](https://github.com/Samagra-Development/Code-X). Maybe you could sort out the workflow and make a first pull request.
-
-***
 
 # Code-X 2022 Meetings Table
 
