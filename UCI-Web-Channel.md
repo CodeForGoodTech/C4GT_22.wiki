@@ -14,7 +14,7 @@ The goal of this project is to enhance and upgrade a custom web channel for UCI,
    - List (cascaded and multi-select) as a dropdown
    - Persistence of Messages
    - Fetching Older Messages
-   - Authentication
+2. Authentication
 
 ## Learning Path
  - [UCI](https://github.com/samagra-comms/uci-pwa)
