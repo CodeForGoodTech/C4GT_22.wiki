@@ -1,3 +1,7 @@
+## GovTech Context
+With 
+
+## Product Explanation
 ## Brief Explanation
 A competency ledger on a private blockchain network of schools for awarding badges and certificates to students can remain decentralized in the private blockchain network of schools and will always be one source of truth for authenticity.
 
@@ -12,7 +16,7 @@ A competency ledger on a private blockchain network of schools for awarding badg
 A Distributed web3 service to be able to create and distribute NFTs to the added network of contacts.
 
 ## Learning Path
-- Repo: [Competency Passbook](https://github.com/Samagra-Development/competency_passbook)
+- [Competency Passbook](https://github.com/Samagra-Development/competency_passbook)
 
 | Category | Rating |
 | :-- | :-- |
