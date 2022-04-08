@@ -3,7 +3,6 @@
   <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Code-for-GovTech">Code for GovTech</a></li>
     <ul>
       <li><a href="https://github.com/Samagra-Development/Code-X/wiki/UCI-Web-Channel">UCI Web Channel</a></li>
-      <li><a href="https://github.com/Samagra-Development/Code-X/wiki/DOC-Generator">Doc Generator</a></li>
       <li><a href="https://github.com/Samagra-Development/Code-X/wiki/Admin-for-Sunbird-RC">Admin for Sunbird RC</a></li>
       <li><a href="https://github.com/Samagra-Development/Code-X/wiki/Yet-Another-URL-Shortener-(YAUS)">URL Shortener (YAUS)</a></li>
       <li><a href="https://github.com/Samagra-Development/Code-X/wiki/OAuth2-Proxy----Fusionauth-Config">OAuth2 Proxy <> Fusionauth Config</a></li>
