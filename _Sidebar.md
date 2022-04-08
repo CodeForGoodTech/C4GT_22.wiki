@@ -13,5 +13,8 @@
 </a></li>
     </ul>
 
+## Mentors
+- <a href="https://github.com/Samagra-Development/Code-X/wiki/UCI-Web-Channel">Guidelines</a>
+
 ## Contacts
 - [Contact and Information](admin@samagragovernance.in)
