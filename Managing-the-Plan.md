@@ -5,7 +5,7 @@ The application process assists in developing a good preliminary outline of a st
 
 Please note that even though you and your contributor can decide to change the project from what was originally proposed, both of you need to agree on the change. It is important to make sure that the contributor has the appropriate background knowledge for the new changes. contributors will be able to edit their project title and abstract until the coding officially begins.
 
-### A good strategic plan includes:
+#### A good strategic plan includes:
 
 - **A high-level design document**: Think about the architecture and design of the new feature or enhancements that you are making to your community’s project. Take some time to teach your contributor to think about usability by writing a few quick use cases and scenarios, and consider the introduction of any new dependencies.
 
