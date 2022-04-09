@@ -10,6 +10,9 @@ Signal is an open source messaging platform. This project will enable UCI to use
 2. Creation of Signal Adapter based on UCI messaging [spec](https://samagra-development.github.io/docs/docs/XMessageSpec)
 3. Deployment scripts using Docker of 1 and 2 on Samagra Servers
 
+## Learning Path
+1. [Signal Server](https://github.com/signalapp/Signal-Server)
+
 | Category | Rating |
 | :-- | :-- |
 | Low Hanging Fruit | - |
