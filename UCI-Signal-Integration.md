@@ -6,9 +6,9 @@ UCI is an open source platform that enables exactly this - a configurable platfo
 
 ## Features to be Implemented
 Signal is an open source messaging platform. This project will enable UCI to use signal frontends as a message distribution frontend.
-1. Ideation and prototyping of using Signal as a `Channel` in UCI. The [Signal Server](https://github.com/signalapp/Signal-Server) will be replaced with UCI.
+1. Ideation and prototyping of using Signal as a `Channel` in UCI. The [Signal Server](https://github.com/signalapp/Signal-Server) will be replaced with UCI
 2. Creation of Signal Adapter based on UCI messaging [spec](https://samagra-development.github.io/docs/docs/XMessageSpec)
-3. Deployment scripts using Docker of 1 and 2 on Samagra Servers.
+3. Deployment scripts using Docker of 1 and 2 on Samagra Servers
 
 | Category | Rating |
 | :-- | :-- |
