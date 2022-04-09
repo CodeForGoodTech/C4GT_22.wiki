@@ -44,7 +44,7 @@ Please edit this wiki/reach out to us to add more proposals for Code-X 2022.
 * If you are interested in an application - great! We encourage your application. So the question is how to get started with the topic, just a few points:
 * If you are interested in trying to make contributions, see out issues with the label [good first issue](https://github.com/Samagra-Development/Code-X). Maybe you could sort out the workflow and make a first pull request.
 
-# Code-X 2022 Meetings Table
+# Code4GovTech 2022 Meetings Table
 
 To coordinate work, we have had regular meetings for the different topics open for the community. For example for 2022, find all the Code-X calls sorted on topics. Keeping the meetings open for everyone to join.
 
