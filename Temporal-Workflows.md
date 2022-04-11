@@ -19,6 +19,6 @@ Ability to create a REST wrapper for a workflow and able to control workflow out
 | Difficulty | - |
 | Risk/Exploratory | ** |
 | Core Development | *** |
-| Mentors | |
 | Skills | Python/Java/Go/Php; Concepts: Workflows, SDKs, gRPC, Rest Apis, SQL/NoSQL |
+| Mentors | Ashish |
 | Project size | 350 hours |
