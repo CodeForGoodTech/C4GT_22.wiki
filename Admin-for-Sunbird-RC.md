@@ -24,5 +24,3 @@ This project is aimed at creating an auto generated registry management tool i.e
 | Skills | Javascript, Reactjs, NextJS |
 | Possible mentors | [Shruti](https://github.com/Shruti3004), [Chakshu](https://github.com/ChakshuGautam) |
 | Project size | 350 hours (2 months fulltime)|
-
-***
