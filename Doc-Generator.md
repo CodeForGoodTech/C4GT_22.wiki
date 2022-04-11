@@ -16,9 +16,8 @@ Doc generator is a plugin-based service that will help in generating reports, do
 | Difficulty | - |
 | Risk/Exploratory | *** |
 | Core Development | ** |
-| Project Infrastructure | * |
-| Possible mentors | Radhay |
 | Skills | Django, React, PSQL |
-| Project size | 350 hours (2 months fulltime) x 2 (One for each feature)|
+| Mentor | [Bachi](https://github.com/bachia) |
+| Project size | 350 hours |
 
 ***
