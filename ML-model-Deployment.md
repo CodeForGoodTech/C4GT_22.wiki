@@ -8,11 +8,10 @@ Datagov is aimed at enabling ... <to be filled>. Datagov also allows for creatio
 
 | Category | Rating |
 | :-- | :-- |
-| Low Hanging Fruit | - |
+| Difficulty | - |
 | Risk/Exploratory | *** |
 | Core Development | ** |
-| Project Infrastructure | * |
-| Possible mentors | Shruti, Chakshu |
-| Project size | 350 hours (2 months fulltime)|
+| Possible mentors | Ashish |
+| Project size | 350 hours |
 
 ***
