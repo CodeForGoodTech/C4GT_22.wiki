@@ -14,8 +14,12 @@ Interested in becoming a mentor? Please reach out to us!
 
 * [Shruti Agarwal](https://github.com/Shruti3004)
 * [Chakshu Gautam](https://github.com/ChakshuGautam)
-* [Radhay Anand](https://github.com/radhay-samagra)
-* [Charanpreet Singh](https://github.com/charanpreet-samagra)
+* [Bharat Kashyap](https://github.com/bharatkashyap)
+* [Ashwin Date](https://github.com/coolbung)
+* [Parth Lawate](https://github.com/parthlawate)
+* [Arun Rajput]()
+* [Bachi Allamsetty](https://github.com/bachia)
+* [Ashish Yadav](https://github.com/ashish-samagra)
 
 # Project Proposals
 
