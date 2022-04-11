@@ -15,11 +15,11 @@ Signal is an open source messaging platform. This project will enable UCI to use
 
 | Category | Rating |
 | :-- | :-- |
-| Low Hanging Fruit | - |
+| Difficulty | - |
 | Risk/Exploratory | *** |
 | Core Development | ** |
-| Project Infrastructure | * |
-| Possible mentors | Shruti, Chakshu |
+| Skills | - |
+| Mentors | [Chakshu](https://github.com/ChakshuGautam), [Shruti](https://github.com/Shruti3004) |
 | Project size | 350 hours (2 months fulltime) |
 
 ***
