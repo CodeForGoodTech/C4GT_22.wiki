@@ -19,9 +19,8 @@ The goal is to add FusionAuth as a provider
 | Difficulty | - |
 | Risk/Exploratory | *** |
 | Core Development | ** |
-| Project Infrastructure | * |
-| Possible mentors | Chakshu |
 | Skills | Oauth2 - OIDC |
+| Mentors | Chakshu |
 | Project size | 350 hours (2 months fulltime)|
 
 ***
