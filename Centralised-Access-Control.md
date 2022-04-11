@@ -20,7 +20,7 @@ The goal is to add FusionAuth as a provider
 | Risk/Exploratory | *** |
 | Core Development | ** |
 | Skills | Oauth2 - OIDC |
-| Mentors | Chakshu |
+| Mentors | [Chakshu](https://github.com/ChakshuGautam) |
 | Project size | 350 hours (2 months fulltime)|
 
 ***
