@@ -9,7 +9,7 @@
   <li><a href="https://github.com/Samagra-Development/Code-X/wiki/Competency-Passbook">Competency Passbook</a></li>
   <li><a href="https://github.com/Samagra-Development/C4GT/wiki/No-code-Admin-Console">No-code Admin Console</a></li>
   <li><a href="https://github.com/Samagra-Development/Code-X/wiki/Temporal-Workflows">Temporal Workflows</a></li>
-  <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Govtech-ML-model-deployment-toolchain">ML Model Deployment</a></li>
+  <li><a href="https://github.com/Samagra-Development/C4GT/wiki/ML-model-Deployment">ML Model Deployment</a></li>
   <li><a href="https://github.com/Samagra-Development/Code-X/wiki/Yet-Another-URL-Shortener-(YAUS)">URL Shortener (YAUS)</a></li>
   <li><a href="https://github.com/Samagra-Development/Code-X/wiki/Android-Cascaded-Data-Module">Android Cascaded Data Module</a></li>
 </ul>
