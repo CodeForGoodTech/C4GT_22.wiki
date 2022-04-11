@@ -20,8 +20,8 @@ A distributed web3 service to be able to create and distribute NFTs to the added
 | Difficulty | - |
 | Risk/Exploratory | ** |
 | Core Development | ** |
-| Skills | Python/Java/Go/Php; Concepts: Workflows, SDKs, gRPC, Rest Apis, SQL/NoSQL |
-| Possible mentors | |
+| Skills | Python/JS/React/Angular/HTML/CSS; Concepts: blockchain, smart contracts, Web3 |
+| Mentors | |
 | Project size | 350 hours |
 
 ***
