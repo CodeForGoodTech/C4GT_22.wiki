@@ -22,4 +22,3 @@ This project aims at the deployment of those to existing projects. You will be c
 | Mentors | Ashish |
 | Project size | 350 hours |
 
-***
