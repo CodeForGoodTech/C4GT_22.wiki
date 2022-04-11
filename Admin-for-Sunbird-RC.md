@@ -13,6 +13,7 @@ This project is aimed at creating an auto generated registry management tool i.e
 
 ## Learning Path
 * [X-admin](https://github.com/Samagra-Development/x-admin)
+* [Config Schemas](https://github.com/Sunbird-RC/sunbird-rc-core/tree/main/tools/cli/src/templates/config/schemas)
 
 | Category | Rating |
 | :-- | :-- |
