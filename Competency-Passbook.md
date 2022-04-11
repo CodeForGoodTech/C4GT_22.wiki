@@ -21,7 +21,7 @@ A distributed web3 service to be able to create and distribute NFTs to the added
 | Risk/Exploratory | ** |
 | Core Development | ** |
 | Skills | Python/JS/React/Angular/HTML/CSS; Concepts: blockchain, smart contracts, Web3 |
-| Mentors | |
+| Mentors | [Bharat](https://github.com/bharatkashyap) |
 | Project size | 350 hours |
 
 ***
