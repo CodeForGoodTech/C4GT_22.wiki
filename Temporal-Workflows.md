@@ -22,5 +22,3 @@ Ability to create a REST wrapper for a workflow and able to control workflow out
 | Possible mentors | Radhay |
 | Skills | Backend Language: Python, JS; Familiarity with blockchain, smart contracts, Web3 concepts, databases, REST; Frontend: React/Angular/JS/Html/Css |
 | Project size | 175 hour |
-
-***
