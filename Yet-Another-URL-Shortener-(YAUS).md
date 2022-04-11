@@ -21,5 +21,5 @@ The end goal is to create a platform like https://branch.io/ for Government
 | Core Development | ** |
 | Project Infrastructure | * |
 | Skills | Typescript, React |
-| Possible mentors | [Shruti](https://github.com/Shruti3004), [Chakshu](https://github.com/ChakshuGautam) |
+| Possible mentors |  |
 | Project size | 350 hours (2 months fulltime)|
