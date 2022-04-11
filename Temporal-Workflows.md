@@ -11,7 +11,8 @@ Ability to create a REST wrapper for a workflow and able to control workflow out
 3. Demonstrating fault tolerance of the service
 
 ## Learning Path
-- Repo: [Temporal](https://github.com/radhay-samagra/temporal), [Workflow Manager](https://github.com/Samagra-Development/workflow-manager)
+- [Temporal](https://github.com/radhay-samagra/temporal)
+- [Workflow Manager](https://github.com/Samagra-Development/workflow-manager)
 
 | Category | Rating |
 | :-- | :-- |
