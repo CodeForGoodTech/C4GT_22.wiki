@@ -19,7 +19,6 @@ The end goal is to create a platform like https://branch.io/ for Government
 | Difficulty | - |
 | Risk/Exploratory | *** |
 | Core Development | ** |
-| Project Infrastructure | * |
 | Skills | Typescript, React |
-| Possible mentors |  |
-| Project size | 350 hours (2 months fulltime)|
+| Possible mentors | Bachi |
+| Project size | 350 hours |
