@@ -14,8 +14,6 @@ The end goal is to create a platform like https://branch.io/ for Government
 ## Learning Path
 * [YAUS](https://github.com/Samagra-Development/yaus)
 
-***
-
 | Category | Rating |
 | :-- | :-- |
 | Difficulty | - |
@@ -25,5 +23,3 @@ The end goal is to create a platform like https://branch.io/ for Government
 | Skills | Typescript, React |
 | Possible mentors | [Shruti](https://github.com/Shruti3004), [Chakshu](https://github.com/ChakshuGautam) |
 | Project size | 350 hours (2 months fulltime)|
-
-***
