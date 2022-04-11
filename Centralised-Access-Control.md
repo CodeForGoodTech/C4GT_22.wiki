@@ -14,8 +14,6 @@ The goal is to add FusionAuth as a provider
 1. [Oauth2 Proxy](https://github.com/oauth2-proxy/oauth2-proxy)
 2. [Fusionauth OIDC Documenation](https://fusionauth.io/docs/v1/tech/oauth/)
 
-*** 
-
 | Category | Rating |
 | :-- | :-- |
 | Difficulty | - |
