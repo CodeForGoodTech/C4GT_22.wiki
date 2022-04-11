@@ -21,9 +21,9 @@ The goal of this project is to enhance and upgrade a custom web channel for UCI,
 
 | Category | Rating |
 | :-- | :-- |
-| Low Hanging Fruit | *** |
+| Difficulty | *** |
 | Risk/Exploratory | * |
 | Core Development | * |
 | Skills | Javascript, Reactjs, Typescript, Web Socket |
-| Possible mentors | [Shruti](https://github.com/Shruti3004), [Chakshu](https://github.com/ChakshuGautam) |
+| Mentors | [Shruti](https://github.com/Shruti3004), [Chakshu](https://github.com/ChakshuGautam) |
 | Project size | 350 hour |
