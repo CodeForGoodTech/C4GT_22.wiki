@@ -22,6 +22,6 @@ A distributed web3 service to be able to create and distribute NFTs to the added
 | Core Development | ** |
 | Skills | Python/Java/Go/Php; Concepts: Workflows, SDKs, gRPC, Rest Apis, SQL/NoSQL |
 | Possible mentors | |
-| Project size | 350 hour |
+| Project size | 350 hours |
 
 ***
