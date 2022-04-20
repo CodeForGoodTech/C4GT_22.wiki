@@ -5,7 +5,7 @@ Most of the GovTech use cases such as teacher transfer, job applications for une
 Enable GovTech workflows such as If this then that (IFTTT), escalations and alerts to be configured and run through a combination of open source products - n8n(workflow builder) and temporal(runner).
 
 ## Features to be Implemented
-Implementing a Restful service for creating workflows for Student Registration, Student Transfer, or LMS for students' overall progress using temporal and demonstrating fault-tolerance nature of workflows and scaling of workers.
+Implementing a Restful service for creating workflows using temporal and demonstrating fault-tolerance nature of workflows and scaling of workers.
 Ability to create a REST wrapper for a workflow and able to control workflow outcomes with signals and demonstrate fault tolerance of the service
 1. Create a simple workflow in n8n using nodes and port it to temporal.
 2. Autogenerate workflows created in n8n in temporal.io using ASTs.
