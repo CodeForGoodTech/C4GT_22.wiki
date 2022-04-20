@@ -8,7 +8,7 @@ Enable GovTech workflows such as If this then that (IFTTT), escalations and aler
 Adding a workflow runner to n8n outside of the default one. Implementing a Restful service for creating workflows and demonstrating fault-tolerance nature of workflows and scaling of workers.
 
 1. Create a simple workflow in n8n using nodes and port it to temporal.
-2. Autogenerate workflows created in n8n in [temporal](temporal.io) using ASTs.
+2. Autogenerate workflows created in n8n in [temporal](https://github.com/radhay-samagra/temporal) using ASTs.
 3. Allow n8n UI to trigger workflows in n8n rather than it's default bullmq based queue
 4. REST/gRPC wrapper for a workflow and able to control workflow outcomes with signals. Ability to use a stream of data as an input.
 5. ACL implementation.
