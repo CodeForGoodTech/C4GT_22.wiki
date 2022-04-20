@@ -20,7 +20,7 @@ Adding a workflow runner to n8n outside of the default one. Implementing a Restf
 
 | Category | Rating |
 | :-- | :-- |
-| Difficulty | - |
+| Difficulty | *** |
 | Risk/Exploratory | ** |
 | Core Development | *** |
 | Skills | Typescript; Concepts: Workflows, Distributed Queues, RPCs, AST |
