@@ -18,7 +18,7 @@ The goal of this project is to enhance and upgrade the structural architecture o
 
 
 ## Learning Path
- - [UCI](https://github.com/samagra-comms/uci-pwa)
+ - [Shiksha-frontend](https://github.com/shiksha-platform/frontend-modulefederation)
 
 | Category | Rating |
 | :-- | :-- |
