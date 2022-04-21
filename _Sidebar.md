@@ -21,7 +21,7 @@
 
 ### Proposal
 
-- <a href="https://github.com/Samagra-Development/C4GT/wiki/What-makes-a-Good-Mentor%3F">What makes a good mentor?</a>
+- <a href="https://github.com/Samagra-Development/C4GT/wiki/Sample-Proposal">What points a proposal have?</a>
 
 ### Contacts
 - [Contact and Information](admin@samagragovernance.in)
