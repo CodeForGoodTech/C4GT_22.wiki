@@ -20,4 +20,3 @@ This project is aimed at creating a PoC for auto-generation of X-admin through a
 | Possible mentors | [Bharat](https://github.com/bharatkashyap) |
 | Project size | 350 hours |
 
-***
