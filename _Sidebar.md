@@ -12,8 +12,8 @@
   <li><a href="https://github.com/Samagra-Development/C4GT/wiki/ML-model-Deployment">ML Model Deployment</a></li>
   <li><a href="https://github.com/Samagra-Development/Code-X/wiki/Yet-Another-URL-Shortener-(YAUS)">URL Shortener (YAUS)</a></li>
   <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Doc-Generator">Doc Generator</a></li>
-<li><a href="https://github.com/Samagra-Development/C4GT/wiki/Shiksha-Postgres-Adapter">Shiksha Postgres Adapter</a></li>
-<li><a href="https://github.com/Samagra-Development/C4GT/wiki/CMS-and-Announcements-Module-for-Shiksha">CMS and Announcements Module for Shiksha</a></li>
+  <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Shiksha-Postgres-Adapter">Shiksha Postgres Adapter</a></li>
+  <li><a href="https://github.com/Samagra-Development/C4GT/wiki/CMS-and-Announcements-Module-for-Shiksha">CMS and Announcements Module for Shiksha</a></li>
 
 </ul>
 
@@ -23,7 +23,7 @@
 
 ### Proposal
 
-- <a href="https://github.com/Samagra-Development/C4GT/wiki/Sample-Proposal">What points a proposal have?</a>
+- <a href="https://github.com/Samagra-Development/C4GT/wiki/Sample-Proposal">What points a proposal should have?</a>
 
 ### Contacts
 - [Contact and Information](admin@samagragovernance.in)
