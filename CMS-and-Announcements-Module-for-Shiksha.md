@@ -2,7 +2,7 @@
 Once Shiksha starts getting deployed, deployers will need to be able to create content pages and announcements. This would be useful for the deployers to show announcements about events. Content pages would be useful to show information about the sponsoring ministry / authority, help and FAQ pages.
 
 ## Product Explanation
-The project will allow 2 areas
+The project will allow 2 areas:
 - Manage announcements
 - Manage content pages
 
@@ -25,5 +25,5 @@ The project will allow 2 areas
 | Risk/Exploratory |	** |
 | Core Development |	** |
 | Skills |	NodeJS, ReactJS, Any database |
-| Mentor |	Arun, Ashwin |
+| Mentor |	Arun, [Ashwin](https://github.com/coolbung) |
 | Project size | 150 - 200 hours |
