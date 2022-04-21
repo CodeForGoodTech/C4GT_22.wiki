@@ -1,4 +1,4 @@
-## What points a proposal have?
+## What points a proposal should have?
 
 1. Relevant skills
    1. What are your languages of choice and how do they relate to the project?
