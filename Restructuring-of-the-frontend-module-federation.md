@@ -1,5 +1,5 @@
 ## GovTech Context
-Everyone needs nudges to get something done - whether it is a student prepping for a school examination or a district official assessing state of education in their district or a youngster looking for a job and there are about 20lakh+ students, 40lakh+ unemployed youth and roughly 2lakh government officers in Haryana alone. Imagine the scale of these users across the entire country and globally. 
+Edtech in India has expanded exponentially since the onset of Covid in a fragmented offline universe of public schools. Public schools form the backbone of education in India and as the world came online there have been no trustworthy ways for the public school education system to leverage the power of this edtech growth. Shiksha's mission is to empower the public education systems with edtech products that have delightful and dependable end user experiences, are interoperable with NDEAR building blocks and easy to build on.
 
 ## Product Explanation
 UCI is an open source platform that enables exactly this - a configurable platform to enable personalised chatbot communication across channels such as WhatsApp, Telegram, SMS, email and more. With UCI you can plugin any federated set of users, any micro experience generating transformers and any distribution channel adapters.
