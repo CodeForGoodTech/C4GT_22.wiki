@@ -21,16 +21,23 @@ Interested in becoming a mentor? Please reach out to us!
 * [Bachi Allamsetty](https://github.com/bachia)
 * [Ashish Yadav](https://github.com/ashish-samagra)
 
-# Project Proposals
+# Project Ideas
 
-Please edit this wiki/reach out to us to add more proposals for Code-X 2022.
+Please edit this wiki/reach out to us to add more proposals for C4GT 2022.
 
-1. [UCI Web Channel](https://github.com/Samagra-Development/Code-X/wiki/UCI-PWA)
-2. [DOC Generator](https://github.com/Samagra-Development/Code-X/wiki/DOC-Generator)
-3. [Admin for Sunbird RC](https://github.com/Samagra-Development/Code-X/wiki/Admin-for-Sunbird-RC)
-4. [YAUS](https://github.com/Samagra-Development/Code-X/wiki/YAUS)
-5. [Govtech ML model deployment toolchain](https://github.com/Samagra-Development/Code-X/wiki/Govtech-ML-model-deployment-toolchain)
-6. [OAuth2 Proxy - Provider Configuration for Fusionauth](https://github.com/Samagra-Development/Code-X/wiki/OAuth2-Proxy---Provider-Configuration-for-Fusionauth)
+<ul>
+  <li><a href="https://github.com/Samagra-Development/Code-X/wiki/UCI-Web-Channel">UCI Web Channel</a></li>
+  <li><a href="https://github.com/Samagra-Development/Code-X/wiki/Admin-for-Sunbird-RC">Admin for Sunbird RC</a></li>
+  <li><a href="https://github.com/Samagra-Development/C4GT/wiki/UCI-Signal-Integration">UCI Signal Integration</a></li>
+  <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Centralised-Access-Control">Centralised Access Control</a></li>
+  <li><a href="https://github.com/Samagra-Development/Code-X/wiki/Competency-Passbook">Competency Passbook</a></li>
+  <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Low-code-Admin-Console">Low-code Admin Console</a></li>
+  <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Workflow-Management">Workflow Management</a></li>
+  <li><a href="https://github.com/Samagra-Development/C4GT/wiki/ML-model-Deployment">ML Model Deployment</a></li>
+  <li><a href="https://github.com/Samagra-Development/Code-X/wiki/Yet-Another-URL-Shortener-(YAUS)">URL Shortener (YAUS)</a></li>
+  <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Doc-Generator">Doc Generator</a></li>
+<li><a href="https://github.com/Samagra-Development/C4GT/wiki/Shiksha-Postgres-Adapter">Shiksha Postgres Adapter</a></li>
+</ul>
 
 # Terminologies
 
