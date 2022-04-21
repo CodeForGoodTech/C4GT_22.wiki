@@ -26,5 +26,5 @@ The goal of this project is to enhance and upgrade the structural architecture o
 | Risk/Exploratory | * |
 | Core Development | * |
 | Skills | Javascript, Reactjs, Typescript, Module Federation |
-| Possible mentors | Ashwin, Parth, Arun |
+| Possible mentors | [Ashwin](https://github.com/coolbung), [Arun](https://github.com/arajput) |
 | Project size | 350 hour |
