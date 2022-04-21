@@ -25,5 +25,5 @@ The project will allow 2 areas:
 | Risk/Exploratory |	** |
 | Core Development |	** |
 | Skills |	NodeJS, ReactJS, Any database |
-| Mentor |	Arun, [Ashwin](https://github.com/coolbung) |
+| Mentor |	[Arun](https://github.com/arajput), [Ashwin](https://github.com/coolbung) |
 | Project size | 150 - 200 hours |
