@@ -13,6 +13,8 @@
   <li><a href="https://github.com/Samagra-Development/Code-X/wiki/Yet-Another-URL-Shortener-(YAUS)">URL Shortener (YAUS)</a></li>
   <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Doc-Generator">Doc Generator</a></li>
 <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Shiksha-Postgres-Adapter">Shiksha Postgres Adapter</a></li>
+<li><a href="https://github.com/Samagra-Development/C4GT/wiki/CMS-and-Announcements-Module-for-Shiksha">CMS and Announcements Module for Shiksha</a></li>
+
 </ul>
 
 ### Mentors
