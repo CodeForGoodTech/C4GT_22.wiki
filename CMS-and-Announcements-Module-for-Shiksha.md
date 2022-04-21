@@ -9,8 +9,8 @@ The project will allow 2 areas
 ## Features to be Implemented
 - CRUD APIs and admin screens for Content Page
 - CRUD APIs and admin screens for Announcements
-- Frontend pages for displaying pages
-- Frontend for displaying announcements
+- Frontend pages for displaying content
+- Frontend for displaying announcements 
 
 ## Learning Path
 - [Install the frontend](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Getting-Started)
