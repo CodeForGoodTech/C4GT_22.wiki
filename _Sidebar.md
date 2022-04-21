@@ -1,6 +1,6 @@
 ### [Home](https://github.com/Samagra-Development/C4GT/wiki)
 
-### Project Ideas List
+### Project Ideas
 <ul>
   <li><a href="https://github.com/Samagra-Development/Code-X/wiki/UCI-Web-Channel">UCI Web Channel</a></li>
   <li><a href="https://github.com/Samagra-Development/Code-X/wiki/Admin-for-Sunbird-RC">Admin for Sunbird RC</a></li>
@@ -18,6 +18,10 @@
 ### Mentors
 - <a href="https://github.com/Samagra-Development/C4GT/wiki/What-makes-a-Good-Mentor%3F">What makes a good mentor?</a>
 - <a href="https://github.com/Samagra-Development/C4GT/wiki/Managing-the-Plan ">Managing the Plan</a>
+
+### Proposal
+
+- <a href="https://github.com/Samagra-Development/C4GT/wiki/What-makes-a-Good-Mentor%3F">What makes a good mentor?</a>
 
 ### Contacts
 - [Contact and Information](admin@samagragovernance.in)
