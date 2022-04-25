@@ -16,7 +16,6 @@ Interested in becoming a mentor? Please reach out to us!
 * [Chakshu Gautam](https://github.com/ChakshuGautam)
 * [Bharat Kashyap](https://github.com/bharatkashyap)
 * [Ashwin Date](https://github.com/coolbung)
-* [Parth Lawate](https://github.com/parthlawate)
 * [Arun Rajput]()
 * [Bachi Allamsetty](https://github.com/bachia)
 * [Ashish Yadav](https://github.com/ashish-samagra)
