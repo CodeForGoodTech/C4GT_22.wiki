@@ -61,8 +61,8 @@ Please edit this wiki/reach out to us to add more proposals for C4GT 2022.
 
 To coordinate work, we have had regular meetings for the different topics open for the community. For example for 2022, find all the Code-X calls sorted on topics. Keeping the meetings open for everyone to join.
 
-| Topic(s) | Timings | Meeting link | ICS |
-| :--- | :--- | :---: | :--- |
-| General meeting | *Thursdays* 15:30 - 16:30 UTC | [Microsoft Teams]() | [.ics]() |
-| Project 1 | *Wednesdays* 15:30 - 16:30 UTC | [Microsoft Teams]() | [.ics]() |
+| Topic(s) | Timings | Meeting link |
+| :--- | :--- | :---: |
+| General meeting | *Thursdays* 15:30 - 16:30 UTC | [Microsoft Teams]() |
+| Project 1 | *Wednesdays* 15:30 - 16:30 UTC | [Microsoft Teams]() |
 | - | - | - | - |
