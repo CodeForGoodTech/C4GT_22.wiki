@@ -38,8 +38,10 @@ Please edit this wiki/reach out to us to add more proposals for C4GT 2022.
   <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Doc-Generator">Doc Generator</a></li>
   <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Shiksha-Postgres-Adapter">Shiksha Postgres Adapter</a></li>
   <li><a href="https://github.com/Samagra-Development/C4GT/wiki/CMS-and-Announcements-Module-for-Shiksha">Shiksha CMS and Announcements Module</a></li>
-  <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Restructuring-of-the-frontend-module-federation">Shiksha Frontend Restructuring</a></li></ul>
-
+  <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Restructuring-of-the-frontend-module-federation">Shiksha Frontend Restructuring</a></li>
+  <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Shiksha-Design-System">Shiksha Design System</a></li>
+</ul>
+  
 # Terminologies
 
 | Category | Description |
