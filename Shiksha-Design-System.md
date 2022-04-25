@@ -5,7 +5,7 @@ Edtech in India has expanded exponentially since the onset of Covid in a fragmen
 The aim of Shiksha is to make highly configurable modules which can be embed and extend easily by developers in any of their application and used standalone by providing data points to it.
 
 ## Features to be Implemented 
-The goal of this project is to enhance and upgrade the structural architecture of the repository:
+The goal of this project is to enhance and upgrade the structural architecture of the repository.
 Creating the stories for the Shiskha Frontend.
 
 
