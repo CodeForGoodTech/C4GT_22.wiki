@@ -15,6 +15,7 @@
   <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Shiksha-Postgres-Adapter">Shiksha Postgres Adapter</a></li>
   <li><a href="https://github.com/Samagra-Development/C4GT/wiki/CMS-and-Announcements-Module-for-Shiksha">Shiksha CMS and Announcements Module</a></li>
   <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Restructuring-of-the-frontend-module-federation">Shiksha Frontend Restructuring</a></li>
+  <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Shiksha-Design-System">Shiksha Design System</a></li>
 </ul>
 
 ### Mentors
