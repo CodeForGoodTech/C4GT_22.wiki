@@ -6,15 +6,7 @@ The aim of Shiksha is to make highly configurable modules which can be embed and
 
 ## Features to be Implemented 
 The goal of this project is to enhance and upgrade the structural architecture of the repository:
-1. Restructure the repository in form of the following terminologies: 
-   - Components
-   - Pages
-   - Modules
-   - Application
-   
-   *Note: For more details refer [here](https://github.com/shiksha-platform/frontend-modulefederation/wiki).*
-2. Transfer the code base from javascript to typescript.
-3. Improving the coverage of the codebase.
+Creating the stories for the Shiskha Frontend.
 
 
 ## Learning Path
