@@ -14,6 +14,7 @@ The goal of this project is to enhance and upgrade the structural architecture o
    
    *Note: For more details refer [here](https://github.com/shiksha-platform/frontend-modulefederation/wiki).*
 2. Transfer the code base from javascript to typescript.
+3. Improving the coverage of the codebase.
 
 
 ## Learning Path
