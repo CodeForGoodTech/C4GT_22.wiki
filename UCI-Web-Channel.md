@@ -26,4 +26,4 @@ The goal of this project is to enhance and upgrade a custom web channel for UCI,
 | Core Development | * |
 | Skills | Javascript, Reactjs, Typescript, Web Socket |
 | Mentors | [Shruti](https://github.com/Shruti3004), [Chakshu](https://github.com/ChakshuGautam) |
-| Project size | 300 hours |
+| Project size | 200 hours |
