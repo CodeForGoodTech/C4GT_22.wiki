@@ -26,5 +26,4 @@
 
 - <a href="https://github.com/Samagra-Development/C4GT/wiki/Sample-Proposal">What points a proposal should have?</a>
 
-### Contacts
-- [Contact and Information](admin@samagragovernance.in)
+### <a href="mailto:admin@samagragovernance.in">Contact and Information</a>
