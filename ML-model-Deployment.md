@@ -20,5 +20,5 @@ This project aims at the deployment of those to existing projects. You will be c
 | Core Development | ** |
 | Skills |  |
 | Mentors | Ashish |
-| Project size | 350 hours |
+| Project size | 200 hours |
 
