@@ -25,4 +25,4 @@ Adding a workflow runner to n8n outside of the default one. Implementing a Restf
 | Core Development | *** |
 | Skills | Typescript; Concepts: Workflows, Distributed Queues, RPCs, AST |
 | Mentors | Ashish |
-| Project size | 350 hours |
+| Project size | 200 hours |
