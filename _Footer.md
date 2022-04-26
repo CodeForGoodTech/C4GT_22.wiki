@@ -1,1 +1,1 @@
-<p align="center">C4GT</p>
+<p align="center">Copyright &copy; 2022 | All Rights Reserved</p>
