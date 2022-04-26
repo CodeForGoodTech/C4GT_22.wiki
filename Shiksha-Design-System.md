@@ -20,4 +20,4 @@ Creating the stories for the Shiskha Frontend.
 | Core Development | * |
 | Skills | Javascript, Reactjs, Typescript, Module Federation |
 | Possible mentors | [Ashwin](https://github.com/coolbung), [Arun](https://github.com/arajput) |
-| Project size | 150 hour |
+| Project size | 200 hours |
