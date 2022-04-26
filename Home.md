@@ -1,10 +1,10 @@
 # Code for GovTech (C4GT)
 
-C4GT has been conceptualised as a summer coding program to establish SamagraX as a pioneer in OpenSource GovTech.
- - C4GT will be an opportunity for students from top 30 engineering schools in India to experience the GovTech space.
- - The program will be organised annually over a period of 5 months, anchored end-to-end by SamagraX.
- - There will be a set of GovTech problem statements every year for the participants to work on.
- - Shortlisted participants (contributors) will receive mentorship of leading practitioners in GovTech over 5 months.
+C4GT has been conceptualised as a summer coding program to create a community that can build and contribute to global digital public goods.
+ - C4GT will be an opportunity for 3rd/4th year engineering students from Tier 1/2 campuses in India to experience the GovTech space
+ - The program will be organized annually over 3 months (mid May-mid Aug), anchored by Samagra with support from partners
+ - There will be a set of GovTech problem statements every year for the participants to work on
+ - Shortlisted participants (contributors) will receive mentorship of leading practitioners in GovTech over 3 months
 
 # Mentors
 
@@ -12,17 +12,17 @@ Interested in becoming a mentor? Please reach out to us!
 
 #### Proposals so far:
 
-* [Shruti Agarwal](https://github.com/Shruti3004)
-* [Chakshu Gautam](https://github.com/ChakshuGautam)
-* [Bharat Kashyap](https://github.com/bharatkashyap)
-* [Ashwin Date](https://github.com/coolbung)
 * [Arun Rajput]()
-* [Bachi Allamsetty](https://github.com/bachia)
 * [Ashish Yadav](https://github.com/ashish-samagra)
+* [Ashwin Date](https://github.com/coolbung)
+* [Bachi Allamsetty](https://github.com/bachia)
+* [Bharat Kashyap](https://github.com/bharatkashyap)
+* [Chakshu Gautam](https://github.com/ChakshuGautam)
+* [Shruti Agarwal](https://github.com/Shruti3004)
 
 # Project Ideas
 
-Please edit this wiki/reach out to us to add more proposals for C4GT 2022.
+Following is the list of project ideas for C4GT 2022:
 
 <ul>
   <li><a href="https://github.com/Samagra-Development/Code-X/wiki/UCI-Web-Channel">UCI Web Channel</a></li>
