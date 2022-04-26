@@ -1,7 +1,9 @@
 ## GovTech Context
-Once Shiksha starts getting deployed, deployers will need to be able to create content pages and announcements. This would be useful for the deployers to show announcements about events. Content pages would be useful to show information about the sponsoring ministry / authority, help and FAQ pages.
+Edtech in India has expanded exponentially since the onset of Covid in a fragmented offline universe of public schools. Public schools form the backbone of education in India and as the world came online there have been no trustworthy ways for the public school education system to leverage the power of this edtech growth. Shiksha's mission is to empower the public education systems with edtech products that have delightful and dependable end user experiences, are interoperable with NDEAR building blocks and easy to build on.
 
 ## Product Explanation
+Once Shiksha starts getting deployed, deployers will need to be able to create content pages and announcements. This would be useful for the deployers to show announcements about events. Content pages would be useful to show information about the sponsoring ministry / authority, help and FAQ pages.
+
 The project will allow 2 areas:
 - Manage announcements
 - Manage content pages
