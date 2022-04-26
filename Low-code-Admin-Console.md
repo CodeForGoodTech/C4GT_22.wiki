@@ -6,9 +6,9 @@ With the need for GovTech products across states and sectors to scale initiative
 
 ## Features to be Implemented
 This project is aimed at creating a PoC for auto-generation of X-admin through amplication:
-- Config Driven.
-- Custom query
-- Filter 
+- A config driven, dashboard should be prepared.
+- With current implementation, we need to pass custom queries for fetching information, ideally that shouldn't be the case.
+- For applying filters in the queries we need to apply custom symbols. 
 
 ## Learning Path
 * [X-admin](https://github.com/Samagra-Development/x-admin)
@@ -20,5 +20,5 @@ This project is aimed at creating a PoC for auto-generation of X-admin through a
 | Core Development | ** |
 | Skills | Javascript, Reactjs, NextJS |
 | Possible mentors | [Bharat](https://github.com/bharatkashyap) |
-| Project size | 350 hours |
+| Project size | 200 hours |
 
