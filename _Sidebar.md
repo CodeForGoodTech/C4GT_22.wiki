@@ -1,5 +1,7 @@
 ### [Home](https://github.com/Samagra-Development/C4GT/wiki)
 
+### [Why C4GT?](https://github.com/Samagra-Development/C4GT/wiki/Why-C4GT%3F)
+
 ### Project Ideas
 <ul>
   <li><a href="https://github.com/Samagra-Development/Code-X/wiki/UCI-Web-Channel">UCI Web Channel</a></li>
