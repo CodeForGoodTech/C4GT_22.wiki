@@ -30,5 +30,6 @@
 
 - <a href="https://github.com/Samagra-Development/C4GT/wiki/Evaluation-Criteria">Criteria</a>
 
+### [Timelines](https://github.com/Samagra-Development/C4GT/wiki/Timelines)
 
 ### <a href="mailto:admin@samagragovernance.in">Contact and Information</a>
