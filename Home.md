@@ -57,3 +57,11 @@ Following is the list of project ideas for C4GT 2022:
 * If you are interested in an application - great! We encourage your application. So the question is how to get started with the topic, just a few points:
 * If you are interested in trying to make contributions, see out issues with the label [good first issue](https://github.com/Samagra-Development/Code-X). Maybe you could sort out the workflow and make a first pull request.
 
+# Why you should apply!
+
+1. Exposure to the smartest technocrats in the government ecosystem.
+2. Inputs by the best minds in the Indian GovTech ecosystem.
+3. Hands-on mentoring by leading practitioners in the GovTech space 
+Opportunity to contribute to actively evolving Digital Public Goods that impact millions.
+4. Competitive stipend and PPI opportunity with some of the leading organizations in this ecosystem.
+
