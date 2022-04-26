@@ -1,3 +1,9 @@
+
+
+**Title**: Short and precise. 
+
+**Synopsis**: Based on the format, start your proposal with a summary, designed to convince the reviewer to read the rest of the proposal.
+
 ## What points a proposal should have?
 
 1. Relevant skills
