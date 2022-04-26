@@ -23,4 +23,4 @@ All the APIs from the Shiksha backend which includes - Student, Teacher, School,
 | Core Development |	** |
 | Skills |	NodeJS, Postgres |
 | Mentor |	[Ashwin](https://github.com/coolbung) |
-| Project size | 100-150 hours |
+| Project size | 200 hours |
