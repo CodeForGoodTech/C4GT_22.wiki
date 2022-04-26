@@ -1,1 +1,90 @@
-<div class="ritz grid-container" dir="ltr"><table class="waffle" cellspacing="0" cellpadding="0"><thead><tr><th class="row-header freezebar-origin-ltr"></th><th id="1886758623C0" style="width:100px;" class="column-headers-background">A</th><th id="1886758623C1" style="width:100px;" class="column-headers-background">B</th><th id="1886758623C2" style="width:100px;" class="column-headers-background">C</th><th id="1886758623C3" style="width:100px;" class="column-headers-background">D</th><th id="1886758623C4" style="width:100px;" class="column-headers-background">E</th><th id="1886758623C5" style="width:100px;" class="column-headers-background">F</th><th id="1886758623C6" style="width:100px;" class="column-headers-background">G</th></tr></thead><tbody><tr style="height: 20px"><th id="1886758623R0" style="height: 20px;" class="row-headers-background"><div class="row-header-wrapper" style="line-height: 20px">1</div></th><td class="s0" dir="ltr" rowspan="4">Registration and Selection</td><td class="s0" dir="ltr">Selection and Shortlisting Round 1: <span style="font-style:italic;">Registration of Participants</span></td><td class="s1" dir="ltr">Apr 25</td><td class="s2"></td><td class="s3"></td><td class="s4"></td><td class="s4"></td></tr><tr style="height: 20px"><th id="1886758623R1" style="height: 20px;" class="row-headers-background"><div class="row-header-wrapper" style="line-height: 20px">2</div></th><td class="s0" dir="ltr">Selection and Shortlisting Round 2: <span style="font-style:italic;">Proposal Submission </span></td><td class="s4"></td><td class="s5" dir="ltr">May 5 - May 25</td><td class="s6"></td><td class="s4"></td><td class="s4"></td></tr><tr style="height: 20px"><th id="1886758623R2" style="height: 20px;" class="row-headers-background"><div class="row-header-wrapper" style="line-height: 20px">3</div></th><td class="s0" dir="ltr">Selection and Shortlisting Round 3: <span style="font-style:italic;">Closure Chat</span></td><td class="s4"></td><td class="s7" dir="ltr" colspan="2">May 27 - June 3</td><td class="s4"></td><td class="s4"></td></tr><tr style="height: 20px"><th id="1886758623R3" style="height: 20px;" class="row-headers-background"><div class="row-header-wrapper" style="line-height: 20px">4</div></th><td class="s0" dir="ltr">Initimation of results</td><td class="s4"></td><td class="s8"></td><td class="s1" dir="ltr">Jun 4</td><td class="s4"></td><td class="s4"></td></tr><tr style="height: 20px"><th id="1886758623R4" style="height: 20px;" class="row-headers-background"><div class="row-header-wrapper" style="line-height: 20px">5</div></th><td class="s9"></td><td class="s9"></td><td class="s10"></td><td class="s10"></td><td class="s10"></td><td class="s10"></td><td class="s10"></td></tr><tr style="height: 20px"><th id="1886758623R5" style="height: 20px;" class="row-headers-background"><div class="row-header-wrapper" style="line-height: 20px">6</div></th><td class="s0" dir="ltr" rowspan="3">Project </td><td class="s0">Contributor project kick-off</td><td class="s11"></td><td class="s4"></td><td class="s1" dir="ltr">Jun 6</td><td class="s11"></td><td class="s11"></td></tr><tr style="height: 20px"><th id="1886758623R6" style="height: 20px;" class="row-headers-background"><div class="row-header-wrapper" style="line-height: 20px">7</div></th><td class="s0" dir="ltr">Mid-project reviews</td><td class="s4"></td><td class="s4"></td><td class="s4"></td><td class="s1" dir="ltr"></td><td class="s4"></td></tr><tr style="height: 20px"><th id="1886758623R7" style="height: 20px;" class="row-headers-background"><div class="row-header-wrapper" style="line-height: 20px">8</div></th><td class="s0" dir="ltr">Final project reviews</td><td class="s4"></td><td class="s4"></td><td class="s4"></td><td class="s4"></td><td class="s1" dir="ltr"></td></tr><tr style="height: 20px"><th id="1886758623R8" style="height: 20px;" class="row-headers-background"><div class="row-header-wrapper" style="line-height: 20px">9</div></th><td class="s9"></td><td class="s9"></td><td class="s10"></td><td class="s10"></td><td class="s10"></td><td class="s10"></td><td class="s10"></td></tr><tr style="height: 20px"><th id="1886758623R9" style="height: 20px;" class="row-headers-background"><div class="row-header-wrapper" style="line-height: 20px">10</div></th><td class="s12" dir="ltr">Finale</td><td class="s0" dir="ltr">Finale event</td><td class="s13"></td><td class="s13"></td><td class="s13"></td><td class="s13"></td><td class="s1" dir="ltr">Aug 20</td></tr></tbody></table></div>
+<div class="ritz grid-container" dir="ltr">
+   <table class="waffle" cellspacing="0" cellpadding="0">      
+      <tbody>
+         <tr style="height: 20px">           
+            <td class="s0" dir="ltr" rowspan="4">Registration and Selection</td>
+            <td class="s0" dir="ltr">Selection and Shortlisting Round 1: <span style="font-style:italic;">Registration of Participants</span></td>
+            <td class="s1" dir="ltr">Apr 25</td>
+            <td class="s2"></td>
+            <td class="s3"></td>
+            <td class="s4"></td>
+            <td class="s4"></td>
+         </tr>
+         <tr style="height: 20px">            
+            <td class="s0" dir="ltr">Selection and Shortlisting Round 2: <span style="font-style:italic;">Proposal Submission </span></td>
+            <td class="s4"></td>
+            <td class="s5" dir="ltr">May 5 - May 25</td>
+            <td class="s6"></td>
+            <td class="s4"></td>
+            <td class="s4"></td>
+         </tr>
+         <tr style="height: 20px">           
+            <td class="s0" dir="ltr">Selection and Shortlisting Round 3: <span style="font-style:italic;">Closure Chat</span></td>
+            <td class="s4"></td>
+            <td class="s7" dir="ltr" colspan="2">May 27 - June 3</td>
+            <td class="s4"></td>
+            <td class="s4"></td>
+         </tr>
+         <tr style="height: 20px">           
+            <td class="s0" dir="ltr">Initimation of results</td>
+            <td class="s4"></td>
+            <td class="s8"></td>
+            <td class="s1" dir="ltr">Jun 4</td>
+            <td class="s4"></td>
+            <td class="s4"></td>
+         </tr>
+         <tr style="height: 20px">           
+            <td class="s9"></td>
+            <td class="s9"></td>
+            <td class="s10"></td>
+            <td class="s10"></td>
+            <td class="s10"></td>
+            <td class="s10"></td>
+            <td class="s10"></td>
+         </tr>
+         <tr style="height: 20px">            
+            <td class="s0" dir="ltr" rowspan="3">Project </td>
+            <td class="s0">Contributor project kick-off</td>
+            <td class="s11"></td>
+            <td class="s4"></td>
+            <td class="s1" dir="ltr">Jun 6</td>
+            <td class="s11"></td>
+            <td class="s11"></td>
+         </tr>
+         <tr style="height: 20px">            
+            <td class="s0" dir="ltr">Mid-project reviews</td>
+            <td class="s4"></td>
+            <td class="s4"></td>
+            <td class="s4"></td>
+            <td class="s1" dir="ltr"></td>
+            <td class="s4"></td>
+         </tr>
+         <tr style="height: 20px">           
+            <td class="s0" dir="ltr">Final project reviews</td>
+            <td class="s4"></td>
+            <td class="s4"></td>
+            <td class="s4"></td>
+            <td class="s4"></td>
+            <td class="s1" dir="ltr"></td>
+         </tr>
+         <tr style="height: 20px">           
+            <td class="s9"></td>
+            <td class="s9"></td>
+            <td class="s10"></td>
+            <td class="s10"></td>
+            <td class="s10"></td>
+            <td class="s10"></td>
+            <td class="s10"></td>
+         </tr>
+         <tr style="height: 20px">            
+            <td class="s12" dir="ltr">Finale</td>
+            <td class="s0" dir="ltr">Finale event</td>
+            <td class="s13"></td>
+            <td class="s13"></td>
+            <td class="s13"></td>
+            <td class="s13"></td>
+            <td class="s1" dir="ltr">Aug 20</td>
+         </tr>
+      </tbody>
+   </table>
+</div>
