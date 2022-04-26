@@ -1,1 +1,1 @@
-C4GT
+<p align="center">C4GT</p>
