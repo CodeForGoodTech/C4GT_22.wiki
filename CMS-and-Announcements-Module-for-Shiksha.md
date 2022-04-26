@@ -26,4 +26,4 @@ The project will allow 2 areas:
 | Core Development |	** |
 | Skills |	NodeJS, ReactJS, Any database |
 | Mentor |	[Arun](https://github.com/arajput), [Ashwin](https://github.com/coolbung) |
-| Project size | 150 - 200 hours |
+| Project size | 200 hours |
