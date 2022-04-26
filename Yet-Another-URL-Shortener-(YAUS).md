@@ -21,4 +21,4 @@ The end goal is to create a platform like https://branch.io/ for Government
 | Core Development | ** |
 | Skills | Typescript, React |
 | Possible mentors | [Bachi](https://github.com/bachia) |
-| Project size | 350 hours |
+| Project size | 200 hours |
