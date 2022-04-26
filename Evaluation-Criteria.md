@@ -3,7 +3,7 @@
       <tbody>
          <tr style="height: 20px">            
             <td class="s7 softmerge" dir="ltr">
-               <div class="softmerge-inner" style="width:44px;left:-5px">S. No.</div>
+               <div class="softmerge-inner" style="width:44px;left:-5px">S.No.</div>
             </td>
             <td class="s8" dir="ltr">Criteria</td>
             <td class="s9" dir="ltr">Sub-Criteria </td>
