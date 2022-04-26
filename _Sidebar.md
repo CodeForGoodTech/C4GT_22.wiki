@@ -26,9 +26,9 @@
 
 - <a href="https://github.com/Samagra-Development/C4GT/wiki/Sample-Proposal">What points a proposal should have?</a>
 
-### Evaluation Criteria
+### Evaluation Parameters
 
-- <a href="https://github.com/Samagra-Development/C4GT/wiki/Sample-Proposal">What points a proposal should have?</a>
+- <a href="https://github.com/Samagra-Development/C4GT/wiki/Evaluation-Criteria">Criteria</a>
 
 
 ### <a href="mailto:admin@samagragovernance.in">Contact and Information</a>
