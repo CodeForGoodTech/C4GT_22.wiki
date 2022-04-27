@@ -1,1 +1,1 @@
-#
+This period is all about, well, community bonding. Rather than jumping straight into coding, you’ve got some time to learn about organization’s processes, developer interactions, codes of conduct, etc. In community bonding period students can start interacting with their mentors over discord, this helps students to deep dive into the projects and gives them time for learning any new technology related to the project. 
