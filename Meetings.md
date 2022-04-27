@@ -6,5 +6,6 @@
    - Features Implemented/ Bug Fix
    - Screenshots (if any)
    - Links to the Pull requests / Issues
+- The contributor will expected to capture the minutes of meeting for the next week milestones.
 
 ## General Meetings
