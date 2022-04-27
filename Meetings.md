@@ -4,7 +4,7 @@
 - In this, contributor will provide the updates regarding the work which has been done during the week.
 - Contributor will expected to create the week-wise update pages on [this](), this will include:
    - Features Implemented/ Bug Fix
-   - Screenshots <if any>
+   - Screenshots (if any)
    - Links to the Pull requests / Issues
 
 ## General Meetings
