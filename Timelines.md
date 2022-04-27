@@ -13,11 +13,7 @@
       </thead>
       <tbody>
          <tr style="height: 20px">           
-            <td class="s0" dir="ltr" rowspan="11">Program setup</td>            
-            <td class="s3"></td>
-            <td class="s3"></td>
-            <td class="s3"></td>
-            <td class="s3"></td>
+            <td class="s0" dir="ltr" rowspan="11">Program setup</td>                       
          </tr>
          <tr style="height: 20px">           
             <td class="s0" dir="ltr">Announcement of the program</td>            
