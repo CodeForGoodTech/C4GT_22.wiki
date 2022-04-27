@@ -1,4 +1,4 @@
-<div class="ritz grid-container" dir="ltr">
+<div class="ritz grid-container" dir="ltr" align="center">
    <table class="waffle" cellspacing="0" cellpadding="0">      
       <tbody>
          <tr style="height: 20px">            
