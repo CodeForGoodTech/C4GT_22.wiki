@@ -34,6 +34,7 @@
 
 - <a href="https://github.com/Code4GovTech/C4GT/wiki/Calendar">Calendar</a>
 - <a href="https://github.com/Code4GovTech/C4GT/wiki/rules">Terminologies</a>
+- <a href="https://github.com/Code4GovTech/C4GT/wiki/Meetings">Meetings</a>
 
 ### [Timelines](https://github.com/Samagra-Development/C4GT/wiki/timelines)
 
