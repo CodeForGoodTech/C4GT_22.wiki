@@ -8,7 +8,7 @@
 
 - Since different students are working on different idea list, we are supposed to have team spirit & this session really helps in getting to know each other. Prerequisites are to keep video enabled in call.
 
-<div style="width:100%;height:0;padding-bottom:75%;position:relative;"><img src="https://giphy.com/embed/xT9DPIlGnuHpr2yObu" width="100%" height="100%" style="position:absolute" frameBorder="0" class="giphy-embed" allowFullScreen></div>
+<div style="width:100%;height:0;padding-bottom:75%;position:relative;" align="center"><img src="https://github.com/Code4GovTech/C4GT/blob/main/assets/community-bonding.gif" width="250px" style="position:absolute" frameBorder="0" class="giphy-embed" allowFullScreen></div>
 
 
 ## Coding Period
@@ -20,3 +20,5 @@ Students are expected to set up 1:1 meeting with mentors to discuss the project,
 This period will helps both mentors and mentees to make concrete milestones for the project before the actual coding period starts.
 
 Since different students are working on different idea list, we are supposed to have team spirit & this session really helps in getting to know each other. Prerequisites are to keep video enabled in call.
+
+<div style="width:100%;height:0;padding-bottom:75%;position:relative;" align="center"><img src="https://github.com/Code4GovTech/C4GT/blob/main/assets/coding.gif" width="250px" style="position:absolute"></div>
