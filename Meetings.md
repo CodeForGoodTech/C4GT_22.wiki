@@ -9,3 +9,7 @@
 - The contributor will expected to capture the minutes of meeting for the next week milestones.
 
 ## General Meetings
+
+- This is the meeting for all the contributors and mentors for C4GT'22.
+- In this meeting all the contributors will give 5 mins update to their peers and to the other mentors, this will help everyone to understand other's project and how it is creating an impact.
+- This will also be the forum to discuss the problems faced by students and mentors.
