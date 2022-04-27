@@ -30,6 +30,11 @@
 
 - <a href="https://github.com/Samagra-Development/C4GT/wiki/Evaluation-Criteria">Criteria</a>
 
+### Eng Process
+
+- <a href="https://github.com/Code4GovTech/C4GT/wiki/Calendar">Calendar</a>
+- <a href="https://github.com/Code4GovTech/C4GT/wiki/rules">Terminologies</a>
+
 ### [Timelines](https://github.com/Samagra-Development/C4GT/wiki/timelines)
 
 ### <a href="mailto:admin@samagragovernance.in">Contact and Information</a>
