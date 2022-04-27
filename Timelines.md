@@ -100,22 +100,14 @@
             <td class="s4" dir="ltr"></td>
          </tr>         
          <tr style="height: 20px">           
-            <td class="s0" dir="ltr" rowspan="5">Mentor management</td>
+            <td class="s0" dir="ltr" rowspan="4">Mentor management</td>
             <td class="s0" dir="ltr">Onboarding mentors nominated by eGov (Gautam + Viraj), EkStep (Pramod), BECKN (Sujeeth)</td>            
             <td class="s8" dir="ltr"></td>
             <td class="s9"></td>
             <td class="s10"></td>
             <td class="s3"></td>
             <td class="s3"></td>
-         </tr>
-         <tr style="height: 20px">                       
-            <td class="s2" dir="ltr">KN</td>
-            <td class="s8" dir="ltr"></td>
-            <td class="s11"></td>
-            <td class="s10"></td>
-            <td class="s3"></td>
-            <td class="s3"></td>
-         </tr>
+         </tr>         
          <tr style="height: 20px">            
             <td class="s0" dir="ltr">Mentor onboarding mail </td>            
             <td class="s12"></td>
