@@ -1,1 +1,7 @@
-This period is all about, well, community bonding. Rather than jumping straight into coding, you’ve got some time to learn about organization’s processes, developer interactions, codes of conduct, etc. In community bonding period students can start interacting with their mentors over discord, this helps students to deep dive into the projects and gives them time for learning any new technology related to the project. 
+## Community Bonding Period
+
+This period is all about, well, community bonding. Rather than jumping straight into coding, you’ve got some time to learn about organization’s processes, developer interactions, codes of conduct, etc. It’s kind of like an icebreaker session for all the selected students. In community bonding period students can start interacting with their mentors over **discord**, this helps students to deep dive into the projects and gives them time for learning any new technology related to the project. 
+
+Students are expected to set up 1:1 meeting with mentors to discuss the project, seek out help if needed, set up work sessions or talk about professional growth or industry. Contributors can discuss about project requirements, timeline, improvements & problems that they was facing at that moment.
+
+Since different students are working on different idea list, we are supposed to have team spirit & this session really helps in getting to know each other. Prerequisites are to keep video enabled in call.
