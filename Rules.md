@@ -25,11 +25,3 @@ After this, you can start contributing to the codebase making specific feature a
 
 <div style="width:100%;height:0;padding-bottom:75%;position:relative;" align="center"><img src="https://github.com/Code4GovTech/C4GT/blob/main/assets/coding.gif" width="250px" style="position:absolute"></div>
 
-
-
-
-
-## Phase 1 Evaluation
-
-
-## Final Evaluation
