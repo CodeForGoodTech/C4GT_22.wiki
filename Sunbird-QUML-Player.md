@@ -34,31 +34,24 @@ Score should be calculated based on below logic
 If user choose only all correct options then only score should be 1 and and same will be send in telemetry events.
 If user choose only one correct option score should be 0 only and same will be send in telemetry events.
 Send multiple options in telemetry Data. 
-Open Questions:
-Can we convert MCQ to MMCQ while editing Question?
-Can we convert MMCQ to MCQ while editing Question?
 
-Learning Path
+**Open Questions:**
+* Can we convert MCQ to MMCQ while editing Question?
+* Can we convert MMCQ to MCQ while editing Question?
 
-Overview:  https://inquiry.sunbird.org/learn/overview
-Code: https://github.com/project-sunbird/sunbird-quml-player
+## Learning Path
+
+* Overview:  https://inquiry.sunbird.org/learn/overview
+* Code: https://github.com/project-sunbird/sunbird-quml-player
 
 
-
-
-Category
-Rating
-Difficulty
-**
-Risk/Exploratory
-*
-Core Development
--
-Skills
-Angularjs, Typescript, CSS
-Mentors
-Kartheek P
-Project size
-140 Hours
+| Category | Rating |
+| :-- | :-- |
+| Difficulty | ** |
+| Risk/Exploratory | * |
+| Core Development | - |
+| Skills | Angularjs, Typescript, CSS |
+| Mentors | [Kartheek Palla](https://github.com/pallakartheekreddy) |
+| Project size | 140 hours |
 
 
