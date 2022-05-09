@@ -1,5 +1,4 @@
 
-![Samagra@10 Virtual Background](https://user-images.githubusercontent.com/97461673/167369739-6c93bfba-00ed-43a4-b380-bd418a975482.jpg)
 # Code for GovTech (C4GT)
 
 C4GT has been conceptualised as a summer coding program to create a community that can build and contribute to global digital public goods.
