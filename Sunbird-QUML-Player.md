@@ -40,8 +40,8 @@ Current MCQ implementation allows for creators to create MCQs with only one righ
 * Question creation UI we should enable creators to mark more than one option as correct answer using checkbox
 * End user while consuming, He/she can select multiple options in all layout.
 * Score should be calculated based on below logic
-       a. If user choose only all correct options then only score should be 1 and and same will be send in telemetry events.
-       b. If user choose only one correct option score should be 0 only and same will be send in telemetry events.
+a. If user choose only all correct options then only score should be 1 and and same will be send in telemetry events.
+b. If user choose only one correct option score should be 0 only and same will be send in telemetry events.
 * Send multiple options in telemetry Data. 
 
 **Open Questions:**
