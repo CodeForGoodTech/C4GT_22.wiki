@@ -16,8 +16,10 @@
   <li><a href="https://github.com/Samagra-Development/C4GT/wiki/CMS-and-Announcements-Module-for-Shiksha">Shiksha CMS and Announcements Module</a></li>
   <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Restructuring-of-the-frontend-module-federation">Shiksha Frontend Restructuring</a></li>
   <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Shiksha-Design-System">Shiksha Design System</a></li>
-</ul>
+  <li><a href="https://github.com/Code4GovTech/C4GT/wiki/Sunbird-QUML-Player">Sunbird QUML Player</a></li>
+</ul> 
 
+https://github.com/Code4GovTech/C4GT/wiki/Sunbird-QUML-Player
 ### Mentors
 - <a href="https://github.com/Samagra-Development/C4GT/wiki/What-makes-a-Good-Mentor%3F">What makes a good mentor?</a>
 - <a href="https://github.com/Samagra-Development/C4GT/wiki/Managing-the-Plan ">Managing the Plan</a>
