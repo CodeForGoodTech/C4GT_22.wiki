@@ -18,6 +18,7 @@ Interested in becoming a mentor? Please reach out to us!
 * [Bachi Allamsetty](https://github.com/bachia)
 * [Bharat Kashyap](https://github.com/bharatkashyap)
 * [Chakshu Gautam](https://github.com/ChakshuGautam)
+* [Kartheek Palla](https://github.com/pallakartheekreddy)
 * [Shruti Agarwal](https://github.com/Shruti3004)
 
 # Project Ideas
