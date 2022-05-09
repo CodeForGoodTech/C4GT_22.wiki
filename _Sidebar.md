@@ -19,7 +19,6 @@
   <li><a href="https://github.com/Code4GovTech/C4GT/wiki/Sunbird-QUML-Player">Sunbird QUML Player</a></li>
 </ul> 
 
-https://github.com/Code4GovTech/C4GT/wiki/Sunbird-QUML-Player
 ### Mentors
 - <a href="https://github.com/Samagra-Development/C4GT/wiki/What-makes-a-Good-Mentor%3F">What makes a good mentor?</a>
 - <a href="https://github.com/Samagra-Development/C4GT/wiki/Managing-the-Plan ">Managing the Plan</a>
