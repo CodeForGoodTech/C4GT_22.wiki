@@ -13,6 +13,7 @@ The goal is to add FusionAuth as a provider
 ## Learning Path
 1. [Oauth2 Proxy](https://github.com/oauth2-proxy/oauth2-proxy)
 2. [Fusionauth OIDC Documenation](https://fusionauth.io/docs/v1/tech/oauth/)
+3. [Repo](https://github.com/Samagra-Development/oauth2-fa-proxy)
 
 | Category | Rating |
 | :-- | :-- |
