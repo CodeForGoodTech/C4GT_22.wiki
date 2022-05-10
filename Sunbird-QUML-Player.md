@@ -7,6 +7,7 @@ Assessing learners’ understanding of a concept is vital to determine whether o
 Sunbird inQuiry is a building block, open sourced under MIT license, that enables setting up of question banks that can contain questions and question sets for various use cases such as practice, assessment, quiz, worksheet and many more.
 
 **Key capabilities of inQuiry:**
+
 **1. Creation:** of question(s) and question set(s) as per an interoperable QuML spec either using the question set editor, by bulk upload of questions or API .
 
 **2. Configuration:** of the question set behaviour. For ex., randomize the questions from the question bank, limit the number of attempts, set timer etc.
