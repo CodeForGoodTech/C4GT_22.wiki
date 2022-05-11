@@ -1,5 +1,6 @@
 ## GovTech Context
-For a long time in the history of education, students have been subjected to a standard curriculum without factoring in different learning levels across students. The need of the hour is personalised learning, assessment and certification that is focused on targeted competencies at a student level. There are more than 264 million children in government schools in India who need access to such learning. 
+
+The government school curriculum in India has been designed in a standardised manner for each grade. In a typical classroom, however, students are always at varying levels of comprehension and grasping power. There is therefore a need to personalise learning for students so that they can learn at a level suitable to them. There are more than 264 million students in government schools in India who need access to such personalised learning.
 
 Learning passbook is currently being conceptualised as a comprehensive student engagement and learning record available to teachers, parents and students at all times.
 
