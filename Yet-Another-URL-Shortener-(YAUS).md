@@ -16,7 +16,7 @@ The end goal is to create a platform like https://branch.io/ for Government
 
 | Category | Rating |
 | :-- | :-- |
-| Difficulty | - |
+| Difficulty | ** |
 | Risk/Exploratory | *** |
 | Core Development | ** |
 | Skills | Typescript, React |
