@@ -1,6 +1,8 @@
 ## GovTech Context
 For a long time in the history of education, students have been subjected to a standard curriculum without factoring in different learning levels across students. The need of the hour is personalised learning, assessment and certification that is focused on targeted competencies at a student level. There are more than 264 million children in government schools in India who need access to such learning. 
 
+Learning passbook is currently being conceptualised as a comprehensive student engagement and learning record available to teachers, parents and students at all times.
+
 ## Product Explanation
 A competency ledger on a private blockchain network of schools for awarding badges and certificates to students can remain decentralised in the private blockchain network of schools and will always be one source of truth for authenticity.
 
