@@ -1,6 +1,8 @@
 ## GovTech Context
 With the need for GovTech products across states and sectors to scale initiatives, there has been a tremendous jump in the number of tech products that citizens across user personas engage with on a daily basis. Each of these tech products has a government administrator who is responsible for all admin responsibilities such as user and data management, specific to these apps.
 
+Currently Admin consoles are being used as frontend interfaces by state department cells for configuring system settings such as defining master codes, mapping between entities, setting up projects, define start date and end date etc
+
 ## Product Explanation
 [X-Admin](https://github.com/Samagra-Development/x-admin) an open-source framework to create internal admin tools for governance use cases.
 
