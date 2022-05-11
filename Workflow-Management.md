@@ -1,15 +1,14 @@
 ## GovTech Context
-Most of the GovTech use cases such as teacher transfer, job applications for unemployed youth, farmer subsidies, etc. have different processes / workflows. For example - in case of teacher transfers - a teacher applies, post which a senior authority approves, etc.
+Tech has helped move a lot of processes like teacher transfer, job applications for unemployed youth, farmer subsidies, etc from offline to online. We call these **Workflows**. Every workflow comprises of a set of actions and a flow. For example - in case of teacher transfers - first a teacher applies, then a senior authority approves, and so on. Currently, every such workflow is built individually, even though different workflows have a lot in common.
 
 ## Product Explanation
-Enable GovTech workflows such as If this then that (IFTTT), escalations and alerts to be configured and run through a combination of open source products - n8n(workflow builder) and temporal(runner).
+The aim of this project is to enable GovTech workflows such as If This Then That (IFTTT), Escalations and Alerts to be configured in a reusable manner and run through a combination of open source products - n8n (workflow builder) and temporal (runner).
 
 ## Features to be Implemented
-Adding a workflow runner to n8n outside of the default one. Implementing a Restful service for creating workflows and demonstrating fault-tolerance nature of workflows and scaling of workers.
-
+We'd like to add a workflow runner to n8n outside of the default one, implement a Restful service for creating workflows and demonstrating fault-tolerance nature of workflows.
 1. Create a simple workflow in n8n using nodes and port it to temporal.
 2. Autogenerate workflows created in n8n in [temporal](https://github.com/radhay-samagra/temporal) using ASTs.
-3. Allow n8n UI to trigger workflows in n8n rather than it's default bullmq based queue
+3. Allow n8n UI to trigger workflows in n8n rather than it's default bullmq based queue.
 4. REST/gRPC wrapper for a workflow and able to control workflow outcomes with signals. Ability to use a stream of data as an input.
 5. ACL implementation.
 6. Demonstrating fault tolerance of the service.
