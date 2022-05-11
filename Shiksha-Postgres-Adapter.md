@@ -7,7 +7,18 @@ In Shiksha, deployers are able to create adapters which enable the middleware to
 The project will involve creating a new adapter in Shiksha that uses Postgres as a backend. The schemas in Postgres can mimic the schemas from the Shiksha specification to make the implementation of the adapter simple. 
 
 ## Features to be Implemented
-All the APIs from the Shiksha backend which includes - Student, Teacher, School, Attendance, Holidays, Groups, Events and Config
+- Create reference DB schema in Postgres for all the Shiksha entities
+- - Student
+- - Teacher
+- - School
+- - Attendance
+- - Holidays
+- - Groups
+- - Events
+- - Config
+- - Notifications
+- - Worksheets
+- Create a new adapter that uses this Postgres database to the Shiksha APIs
 
 
 ## Learning Path
@@ -17,7 +28,7 @@ All the APIs from the Shiksha backend which includes - Student, Teacher, School,
 
 | Category |	Rating |
 | --- | --- |
-| Difficulty |	- |
+| Difficulty |	** |
 | Risk/Exploratory |	** |
 | Core Development |	** |
 | Skills |	NodeJS, Postgres |
