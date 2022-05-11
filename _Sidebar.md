@@ -9,7 +9,7 @@
   <li><a href="https://github.com/Samagra-Development/Code-X/wiki/Competency-Passbook">Competency Passbook</a></li>
   <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Low-code-Admin-Console">Low-code Admin Console</a></li>
   <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Workflow-Management">Workflow Management</a></li>
-  <li><a href="https://github.com/Samagra-Development/C4GT/wiki/ML-model-Deployment">ML Model Deployment</a></li>
+  <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Machine-Learning-Platform">Machine Learning Platform</a></li>
   <li><a href="https://github.com/Samagra-Development/Code-X/wiki/Yet-Another-URL-Shortener-(YAUS)">URL Shortener (YAUS)</a></li>
   <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Doc-Generator">Doc Generator</a></li>
   <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Shiksha-Postgres-Adapter">Shiksha Postgres Adapter</a></li>
