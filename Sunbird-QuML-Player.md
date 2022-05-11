@@ -1,6 +1,8 @@
 ## GovTech Context
 Assessing learners’ understanding of a concept is vital to determine whether or not the learner has mastered the concept. Due to the ongoing pandemic, every state government is trying to assess the learning loss. One way of doing this is to conduct assessments to evaluate where the learners’ understanding of concepts and plan for interventions.
 
+States are conducting various forms of assessments (Formative, Summative, Baseline, Point in time (Spot) assessments)
+
 ## Product Explanation
  
 **Sunbird inQuiry**
