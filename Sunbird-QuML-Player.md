@@ -1,7 +1,10 @@
 ## GovTech Context
 Assessing learners’ understanding of a concept is vital to determine whether or not the learner has mastered the concept. Due to the ongoing pandemic, every state government is trying to assess the learning loss. One way of doing this is to conduct assessments to evaluate where the learners’ understanding of concepts and plan for interventions.
 
-States are conducting various forms of assessments (Formative, Summative, Baseline, Point in time (Spot) assessments)
+States are currently conducting various forms of assessments (Formative, Summative, Baseline, spot assessments) where students undertake the assessment online on a Mobile App or offline in schools.
+
+Prashnavali is an open source solution built on Sunbird Platform which is adopted by DIKSHA - the national learning platform that is used by all state education departments.
+The platform enables crowd-sourcing of questions by teachers that can be tagged to specific learning outcomes, and be distributed to users as worksheets and assessments across offline / online channels.
 
 ## Product Explanation
  
