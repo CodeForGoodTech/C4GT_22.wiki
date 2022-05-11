@@ -5,7 +5,7 @@ Tech has helped move a lot of processes like teacher transfer, job applications 
 The aim of this project is to enable GovTech workflows such as If This Then That (IFTTT), Escalations and Alerts to be configured in a reusable manner and run through a combination of open source products - n8n (workflow builder) and temporal (runner).
 
 ## Features to be Implemented
-We'd like to add a workflow runner to n8n outside of the default one, implement a Restful service for creating workflows and demonstrating fault-tolerance nature of workflows.
+We'd like to add a workflow runner to n8n outside of the default one, implement a Restful service for creating workflows and demonstrating fault-tolerance nature of workflows. Potential flow of work:
 1. Create a simple workflow in n8n using nodes and port it to temporal.
 2. Autogenerate workflows created in n8n in [temporal](https://github.com/radhay-samagra/temporal) using ASTs.
 3. Allow n8n UI to trigger workflows in n8n rather than it's default bullmq based queue.
