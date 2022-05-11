@@ -17,9 +17,9 @@ The goal is to add FusionAuth as a provider
 
 | Category | Rating |
 | :-- | :-- |
-| Difficulty | - |
+| Difficulty | ** |
 | Risk/Exploratory | *** |
 | Core Development | ** |
-| Skills | Oauth2 - OIDC |
+| Skills | Oauth2 - OIDC, Golang |
 | Mentors | [Chakshu](https://github.com/ChakshuGautam) |
 | Project size | 200 hours |
