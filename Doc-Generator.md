@@ -21,7 +21,7 @@ Doc generator is a plugin-based service that will help in generating reports, do
 
 | Category | Rating |
 | :-- | :-- |
-| Difficulty | - |
+| Difficulty | ** |
 | Risk/Exploratory | *** |
 | Core Development | ** |
 | Skills | Django, React, PSQL |
