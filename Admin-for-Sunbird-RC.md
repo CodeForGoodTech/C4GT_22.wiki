@@ -17,7 +17,7 @@ This project is aimed at creating an auto generated registry management tool i.e
 
 | Category | Rating |
 | :-- | :-- |
-| Difficulty | - |
+| Difficulty | ** |
 | Risk/Exploratory | *** |
 | Core Development | ** |
 | Skills | Javascript, Reactjs, NextJS |
