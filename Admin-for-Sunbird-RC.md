@@ -1,7 +1,12 @@
 ## GovTech Context
-Each government entity needs access to a database of relevant users and beneficiaries - Education department needs to engage with students and teachers, Agriculture department would engage with farmers and so on and so forth. Given the scale of these users i.e. in education sector alone there are more than 9.6 million teachers and 264 million children in India, it is important to store and manage this data properly to ensure ownership, privacy and security. 
+Each government entity needs access to a database of relevant users and beneficiaries - Education department needs to engage with students and teachers, Agriculture department would engage with farmers and so on and so forth. 
 
-Sunbird registries is a global digital public good being currently used as part of DIVOC, a globally recognized digital good for vaccination and health credentialing. It is also used as part of DIKSHA, the national learning platform used by state departments, parents and students. You can access more on Sunbird Registries here <https://docs.sunbirdrc.dev/>
+Use cases such as disbursement of funds, whether in the form of operational expenses like salaries or to provide income support or subsidies under schemes, requires that governments have a clean and verified database of beneficiaries. 
+This makes targeted fund disbursement easy and leakage free. Given the scale of these transactions, for example, central government spending on various farm subsidies alone amount to nearly ~Rs 120,000 crore, it is important to store and manage beneficiary data with privacy and security safeguards in place.
+
+Sunbird registries as a global digital public good is a system, acting as a single source of truth that houses a set of common attributes of the actor in a trustable (attested) and non-repudiable (audited) fashion, made available in the control of the actor enabling actors to authenticate themselves and make claims about them with their consent which can be electronically verified by 3rd party systems.
+
+It is currently used as part of DIVOC, a globally recognized digital good for vaccination and health credentialing. It is also used as part of DIKSHA, the national learning platform used by state departments, parents and students. You can access more on Sunbird Registries here <https://docs.sunbirdrc.dev/>
 
 
 ## Product Explanation
