@@ -3,7 +3,7 @@ Assessing learners’ understanding of a concept is vital to determine whether o
 
 States are currently conducting various forms of assessments (Formative, Summative, Baseline, spot assessments) where students undertake the assessment online on a Mobile App or offline in schools.
 
-Prashnavali is an open source solution built on Sunbird Platform which is adopted by DIKSHA - the national learning platform that is used by all state education departments.
+Prashnavali is an open source solution built on Sunbird building blocks which is adopted by DIKSHA - the national learning platform that is used by all state education departments.
 The platform enables crowd-sourcing of questions by teachers that can be tagged to specific learning outcomes, and be distributed to users as worksheets and assessments across offline / online channels.
 
 ## Product Explanation
