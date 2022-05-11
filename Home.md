@@ -13,7 +13,7 @@ Interested in becoming a mentor? Please reach out to us!
 
 #### Proposals so far:
 
-* [Arun Rajput]()
+* [Arun Rajput](https://github.com/arajput)
 * [Ashish Yadav](https://github.com/ashish-samagra)
 * [Ashwin Date](https://github.com/coolbung)
 * [Bachi Allamsetty](https://github.com/bachia)
