@@ -13,9 +13,19 @@ The goal of this project is to enhance and upgrade the structural architecture o
    - Application
    
    *Note: For more details refer [here](https://github.com/shiksha-platform/frontend-modulefederation/wiki).*
+
+Current code may have fat components. We need to break down the code into pages and components.
+We also need to move components and pages into appropriate modules.
+Currently modules and application codes are within folder packages. We need to restructure into "modules", "apps", "lib" folders.
+
 2. Transfer the code base from javascript to typescript.
+
+Current code is mix of javascript and typescript. we need to add supprt for typescript in the module which does noot have typescript support. Existing component code need to be converted to typescript.
+This [guide](https://react-typescript-cheatsheet.netlify.app/docs/basic/setup) will help in migration
+
 3. Improving the coverage of the codebase.
 
+Current code has very less test cases. We need add testcases and storybooks for the components.
 
 ## Learning Path
  - [Shiksha-frontend](https://github.com/shiksha-platform/frontend-modulefederation)
