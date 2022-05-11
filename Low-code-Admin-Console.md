@@ -17,7 +17,7 @@ This project is aimed at creating a PoC for auto-generation of X-admin through a
 
 | Category | Rating |
 | :-- | :-- |
-| Difficulty | - |
+| Difficulty | * |
 | Risk/Exploratory | *** |
 | Core Development | ** |
 | Skills | Javascript, Reactjs, NextJS |
