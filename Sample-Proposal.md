@@ -21,7 +21,7 @@ Proposal should enlight the following points:
 
 2. Project Details
    1. Project Overview
-      1. Working
+      1. Working and motivation to choose this project
       2. Problems (if any)
       3. Solutions
    2. Implementation Details
