@@ -15,13 +15,13 @@ Proposal should enlight the following points:
 
 **Synopsis**: Based on the format, start your proposal with a summary, designed to convince the reviewer to read the rest of the proposal.
 
-1. Relevant skills
+1. Relevant skills and motivation
    1. What are your languages of choice and how do they relate to the project?
-   2. What do you want to gain out of C4GT? 
+   2. What is your motivation to apply for this project?
 
 2. Project Details
    1. Project Overview
-      1. Working and motivation to choose this project
+      1. Working 
       2. Problems (if any)
       3. Solutions
    2. Implementation Details
