@@ -1,9 +1,9 @@
 One important tool is the creation of a strategic plan. The phrase “project plan” frequently elicits a Pavlovian response of groans, shrieks and malaise in techies. An even more severe reaction has been observed in open source communities. So let’s talk about a “strategic plan” instead, and how it can help your contributor be successful.
 
 ## Creating a Strategic Plan
-The application process assists in developing a good preliminary outline of a strategic plan for the contributor’s accepted project. To increase the probability of program success you should spend time with your contributor, and your development community, refining the plan developed in the application period. This can be done during the community bonding period.
+The application process assists in developing a good preliminary outline of a strategic plan for the project. To increase the probability of program success mentors should spend time with contributors, and the development community, refining the plan developed in the application period as part of the proposal. 
 
-Please note that even though you and your contributor can decide to change the project from what was originally proposed, both of you need to agree on the change. It is important to make sure that the contributor has the appropriate background knowledge for the new changes. contributors will be able to edit their project title and abstract until the coding officially begins.
+Please note that even though you and your contributor can decide to change the project from what was originally proposed, both of you need to agree on the change. It is important to make sure that the contributor has the appropriate background knowledge for the new changes. 
 
 #### A good strategic plan includes:
 
@@ -20,9 +20,9 @@ After you create a strategic plan, you actually need to follow it. Some ways you
 
 - **Collect regular status reports**: Status reports are an important communication tool. They are also important in making sure that time-line slippages and scope creep are addressed in a proactive manner. You do not want to find out two weeks after a milestone due date that your contributor has slipped the date because they have been unable to solve a simple problem.
 
-- **Check off associated milestone tasks**: Find a way to keep track of tasks, and then indicate when they are completed. This can be as simple as keeping an informal to-do list in that is referenced in weekly status reports. You can also use the project management software that the rest of your organization uses. Do what works best within your community, but make sure you do something.
+- **Check off associated milestone tasks**:Keep track of tasks, and then indicate when they are completed. This can be as simple as keeping an informal to-do list in that is referenced in weekly status reports. 
 
-- **Set an expectation of prior notification of missed deadlines**: Your contributor is going to miss project deadlines. Make sure that they understand that it is important to notify you of the missed deadline well in advance. Understanding how long something is going to take to complete is a valuable skill, but it is one that is learned through ongoing evaluation.
+- **Set an expectation of prior notification of missed deadlines**: Your contributor might miss project deadlines. Make sure that they understand that it is important to notify you of the missed deadline well in advance. Understanding how long something is going to take to complete is a valuable skill, but it is one that is learned through ongoing evaluation.
 
 - **If your contributor misses a deadline, make sure you discuss why**: Helping your contributor understand where they become bogged down or stuck helps with future strategic plan development. Remember that you are cultivating a long-time contributor.
 
@@ -35,8 +35,8 @@ Throughout the project you should be delivering effective feedback to your contr
 
 - **Make a point to give positive feedback**: The open source community parcels out compliments all too frugally. When a contributor completes a task on time, and especially when they exceed your expectations, let them know! Early praise is a far better motivator than late criticism.
 
-- **Don’t avoid critique**: Try to put yourself in your contributor’s shoes, and consider how you might want to hear constructive criticism. Phrase suggestions positively. If criticism is personal in nature (i.e. tone of an email, timeliness or other non-code issues), deliver it in private rather than in a public forum. When in doubt, ask for advice from more experienced mentors or from your organization’s administrator.
+- **Don’t avoid critique**: Try to put yourself in your contributor’s shoes, and consider how you might want to hear constructive criticism. Phrase suggestions positively. If criticism is personal in nature (i.e. tone of an email, timeliness or other non-code issues), deliver it in private rather than in a public forum. 
 
-- **Pro Tip**: Don’t let the development of your design document become your C4GT project. It’s useful to set a date for completion of your strategic plan and add a “Start of Coding” milestone.
+- **Pro Tip**: Don’t let the development of your design document become your C4GT project. It’s useful to set a date for completion of your strategic plan and add a “Start of Coding” milestone. Since the timelines are short, ensure that the strategic plan are locked in the first week itself.
 
 - **Don’t Be That Person**: Don’t be overly-critical of date slippage. It happens. Fanatical adherence to dates does not lead to successful project completion, nor does it make your contributor feel excited to contribute to your community long-term.
