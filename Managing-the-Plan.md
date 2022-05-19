@@ -35,7 +35,7 @@ Throughout the project you should be delivering effective feedback to your contr
 
 - **Make a point to give positive feedback**: The open source community parcels out compliments all too frugally. When a contributor completes a task on time, and especially when they exceed your expectations, let them know! Early praise is a far better motivator than late criticism.
 
-- **Don’t avoid critique, but don’t be a jerk**: Try to put yourself in your contributor’s shoes, and consider how you might want to hear constructive criticism. Phrase suggestions positively. If criticism is personal in nature (i.e. tone of an email, timeliness or other non-code issues), deliver it in private rather than in a public forum. When in doubt, ask for advice from more experienced mentors or from your organization’s administrator.
+- **Don’t avoid critique**: Try to put yourself in your contributor’s shoes, and consider how you might want to hear constructive criticism. Phrase suggestions positively. If criticism is personal in nature (i.e. tone of an email, timeliness or other non-code issues), deliver it in private rather than in a public forum. When in doubt, ask for advice from more experienced mentors or from your organization’s administrator.
 
 - **Pro Tip**: Don’t let the development of your design document become your C4GT project. It’s useful to set a date for completion of your strategic plan and add a “Start of Coding” milestone.
 
