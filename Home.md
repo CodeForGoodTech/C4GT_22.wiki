@@ -1,11 +1,11 @@
 
 # Code for GovTech (C4GT)
 
-C4GT has been conceptualised as a summer coding program to create a community that can build and contribute to global digital public goods.
- - An opportunity for 3rd/4th year engineering students from Tier 1/2 campuses in India to experience the GovTech space
- - Organized annually over 3 months (mid May-mid Aug), anchored by Samagra with support from partners
- - There will be a set of GovTech problem statements every year for the participants to work on
- - Shortlisted participants will receive mentorship of leading practitioners in GovTech over 3 months
+C4GT has been conceptualized as a summer coding program to create a community that can build and contribute to global digital public goods.
+ - An opportunity for engineering students in India to experience the GovTech space
+ - Organized annually over 2 months (mid May-Aug)
+ - There will be a set of diverse and engaging GovTech problem statements every year for the participants to work on
+ - Shortlisted participants will receive mentorship from leading practitioners in GovTech ecosystem
 
 # Mentors
 
@@ -53,9 +53,9 @@ Following is the list of project ideas for C4GT 2022:
 
 *Note: Rating is out of 3 stars*
 
-# Interested in Application? - Getting Grip
+# Interested in Application? 
 
-* We encourage your application. So the question is how to get started with the topic, just a few points:
+* Applications will be open between 20 May 2022 - 6 June 2022. Check out the website: https://www.codeforgovtech.in/apply
 * If you are interested in trying to make contributions, see out issues with the label [good first issue](https://github.com/Samagra-Development/Code-X). Maybe you could sort out the workflow and make a first pull request.
 
 # Why you should apply!
