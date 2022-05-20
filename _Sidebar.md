@@ -33,7 +33,6 @@
 
 ### Detailed Process 
 
-- <a href="https://github.com/Code4GovTech/C4GT/wiki/Calendar">Calendar</a>
 - <a href="https://github.com/Code4GovTech/C4GT/wiki/rules">Terminologies</a>
 - <a href="https://github.com/Code4GovTech/C4GT/wiki/Meetings">Meetings</a>
 
