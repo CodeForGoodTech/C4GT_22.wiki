@@ -17,6 +17,7 @@ Goal is to build an end-to-end machine learning solution to allow anyone to trai
 * [PyTorch](https://pytorch.org/)
 * [MLflow](https://mlflow.org/)
 * [Metaflow](https://metaflow.org/)
+* [Repo](https://github.com/Samagra-Development/machine-learning-platform)
 
 | Category | Rating |
 | :-- | :-- |
