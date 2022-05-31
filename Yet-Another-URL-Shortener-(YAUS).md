@@ -20,5 +20,5 @@ The end goal is to create a platform like https://branch.io/ for Government
 | Risk/Exploratory | *** |
 | Core Development | ** |
 | Skills | Typescript, React |
-| Possible mentors | [Bachi](https://github.com/bachia) |
+| Possible mentors | [Manav](https://github.com/anarchistMegabyte) |
 | Project size | 200 hours |
