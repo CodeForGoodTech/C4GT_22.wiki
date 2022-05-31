@@ -19,6 +19,7 @@ C4GT has been conceptualized as a summer coding program to create a community th
 * [Chakshu Gautam](https://github.com/ChakshuGautam)
 * [Kartheek Palla](https://github.com/pallakartheekreddy)
 * [Shruti Agarwal](https://github.com/Shruti3004)
+* [Manav Bharambe](https://github.com/anarchistMegabyte)
 
 # Project Ideas
 
