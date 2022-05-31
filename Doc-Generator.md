@@ -25,5 +25,5 @@ Doc generator is a plugin-based service that will help in generating reports, do
 | Risk/Exploratory | *** |
 | Core Development | ** |
 | Skills | Django, React, PSQL |
-| Mentor | [Bachi](https://github.com/bachia) |
+| Mentor | [Bachi](https://github.com/anarchistMegabyte) |
 | Project size | 200 hours |
