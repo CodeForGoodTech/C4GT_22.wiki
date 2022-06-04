@@ -15,6 +15,9 @@ Signal is an open source messaging platform. This project will enable UCI to use
 ## Learning Path
 1. [Signal Server](https://github.com/signalapp/Signal-Server)
 
+## Repository
+1. [Signal Integration](https://github.com/samagra-comms/signal)
+
 | Category | Rating |
 | :-- | :-- |
 | Difficulty | *** |
