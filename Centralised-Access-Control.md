@@ -8,7 +8,7 @@ OAuth2 Proxy is a reverse proxy and static file server that provides authenticat
 The goal is to add FusionAuth as a provider
 1. [OAuth Provider Configuration](https://oauth2-proxy.github.io/oauth2-proxy/docs/configuration/oauth_provider/) to be added for FusionAuth in OAuth2 Proxy.
 2. Help teams/applications get onboarded to the new proxy.
-3. Deploy the config to the load balancer for all existing services.
+3. Deploy the config in front of the load balancer for all existing services.
 
 ## Learning Path
 1. [Oauth2 Proxy](https://github.com/oauth2-proxy/oauth2-proxy)
