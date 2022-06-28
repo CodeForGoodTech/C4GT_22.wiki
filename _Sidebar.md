@@ -36,4 +36,5 @@
 - <a href="https://github.com/Code4GovTech/C4GT/wiki/rules">Terminologies</a>
 - <a href="https://github.com/Code4GovTech/C4GT/wiki/Meetings">Meetings</a>
 
+### <a href="https://github.com/Code4GovTech/C4GT/wiki/C4GT-community">Community</a>
 ### <a href="mailto:admin@samagragovernance.in">Contact and Information</a>
