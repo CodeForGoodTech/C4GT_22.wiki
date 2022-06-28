@@ -10,6 +10,9 @@
    * 11 July - 22 July
    * 25th July - 5th August
 
+<p align="center">
+<img src="https://user-images.githubusercontent.com/56133783/176230908-34f71c40-9900-4383-a0d3-ecc136f2c540.jpeg" height="800px">
+</p>
 
 ## Problem Statments
 
