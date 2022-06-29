@@ -16,5 +16,5 @@
 
 ### 27 June - 8 July
 * https://github.com/Samarth-HP/templater/issues/5
-* https://github.com/Samagra-Development/Android-Cascaded-Data-Module/issues/1
 * https://github.com/Sunbird-Knowlg/Community/discussions/23
+* https://github.com/Samagra-Development/Android-Cascaded-Data-Module/issues/1
