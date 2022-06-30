@@ -14,7 +14,6 @@ C4GT has been conceptualized as a summer coding program to create a community th
 * [Arun Rajput](https://github.com/arajput)
 * [Ashish Yadav](https://github.com/ashish-samagra)
 * [Ashwin Date](https://github.com/coolbung)
-* [Bachi Allamsetty](https://github.com/bachia)
 * [Bharat Kashyap](https://github.com/bharatkashyap)
 * [Chakshu Gautam](https://github.com/ChakshuGautam)
 * [Kartheek Palla](https://github.com/pallakartheekreddy)
