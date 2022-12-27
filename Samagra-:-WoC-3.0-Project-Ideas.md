@@ -1,4 +1,25 @@
 # Samagra Development
+## Winter of Code 3.0 GDSC IIIT Kalyani Event Details
+It is open-source program with collaborative efforts from 30+ Google Developer Student Clubs. The program will last for a period of 45 days and is based on the lines of GSoC. Student applicants are required to send their proposals to organizations to work on their open-source projects while their mentor evaluate them over a course of the event. Here is the list of projects provided by the Samagra Development. 
+
+
+```
+These are some of the points which we would like to have in the proposals given by the students. 
+- Basic Details
+- Abstract of the Project
+- A rough draft (idea) of implementation
+- Weekly Timeline of the implementation
+- Previous Open Source Experience (if any)
+- About Me section
+```
+
+Event Timelines : 
+
+- `Upto 12th Jan` - Proposal Accepting Period
+- `12th Jan - 20th Jan` - Community Bonding Period
+- `20th Jan - 05th Mar` - Coding Phase
+- `05th Mar - 15th Mar` - Mentor Feedback
+
 
 ## Project 1 : X-Admin Generator
 Generator connects the bridge between the CRUD APIs that comes from Sunbird-RC and the FrondEnd which is named as X-Admin.
