@@ -45,7 +45,7 @@ _Can check detailed proposal format [here](https://github.com/Code4GovTech/C4GT/
 ## Projects
 | Name   |      Links      |  Mentors |
 |----------|:-------------:|------:|
-| Hinglish transformer |  | [Gautam Rajeev](https://github.com/GautamR-Samagra) |
+| Hinglish transformer | [Link](https://github.com/Code4GovTech/C4GT/wiki/WoC:-Hinglish-transformer) | [Gautam Rajeev](https://github.com/GautamR-Samagra) |
 | Immutable DB |   |   |
 | Digital Certificates in a box for your college |  |  |
 | Worksheets in a box for schools | [Link](https://github.com/Code4GovTech/C4GT/wiki/WoC:-Worksheets-in-a-box-for-schools) | [Shruti](https://github.com/Shruti3004) |
