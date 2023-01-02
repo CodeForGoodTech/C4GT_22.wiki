@@ -49,4 +49,6 @@ _Can check detailed proposal format [here](https://github.com/Code4GovTech/C4GT/
 | Immutable DB | [Link](https://github.com/Code4GovTech/C4GT/wiki/WoC:-Immutable-DB)  |   |
 | Digital Certificates in a box for your college | [Link](https://github.com/Code4GovTech/C4GT/wiki/WoC:-Digital-Certificates-in-a-box-for-your-college) |  |
 | Worksheets in a box for schools | [Link](https://github.com/Code4GovTech/C4GT/wiki/WoC:-Worksheets-in-a-box-for-schools) | [Shruti Agarwal](https://github.com/Shruti3004) |
+| Integrating ra-data-samagra with Samarth-Admin | [Link]() | [Harshil Jani](https://github.com/Harshil-Jani) |
+| Access Control Auth | [Link]() | [Khushboo Agarwal](https://github.com/khushbooag4) |
 | Eval framework, best practice experience blocks in govt | | |
