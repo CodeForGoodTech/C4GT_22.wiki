@@ -37,4 +37,5 @@
 - <a href="https://github.com/Code4GovTech/C4GT/wiki/Meetings">Meetings</a>
 
 ### <a href="https://github.com/Code4GovTech/C4GT/wiki/C4GT-community">Community</a>
+- <a href="https://github.com/Code4GovTech/C4GT/wiki/Samagra-:-WoC-3.0-Project-Ideas">Winter of Code</a>
 ### <a href="mailto:admin@samagragovernance.in">Contact and Information</a>
