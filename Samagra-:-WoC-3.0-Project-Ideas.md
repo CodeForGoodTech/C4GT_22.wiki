@@ -1,4 +1,4 @@
-# Samagra Development
+# SamagraX
 ### Winter of Code 3.0 GDSC IIIT Kalyani Event Details
 It is open-source program with collaborative efforts from 30+ Google Developer Student Clubs. The program will last for a period of 45 days and is based on the lines of GSoC. Student applicants are required to send their proposals to organizations to work on their open-source projects while their mentor evaluate them over a course of the event. Here is the list of projects provided by the Samagra Development. 
 
