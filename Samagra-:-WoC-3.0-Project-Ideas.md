@@ -1,5 +1,5 @@
 # SamagraX
-### Winter of Code 3.0 GDSC IIIT Kalyani Event Details
+## Winter of Code 3.0 GDSC IIIT Kalyani Event Details
 It is an open-source program with collaborative efforts from 30+ Google Developer Student Clubs. The program will last for a period of 45 days. Student applicants are required to send their proposals to organizations to work on their open-source projects while their mentor evaluate them over a course of the event. Here is the list of projects provided by SamagraX. 
 
 ```
@@ -13,14 +13,14 @@ These are some of the points which we would like to have in the proposals given 
 ```
 _Can check detailed proposal format [here](https://github.com/Code4GovTech/C4GT/wiki/Sample-Proposal)._
 
-### Event Timelines : 
+## Event Timelines : 
 
 - `Upto 12th Jan` - Proposal Accepting Period
 - `12th Jan - 20th Jan` - Community Bonding Period
 - `20th Jan - 05th Mar` - Coding Phase
 - `05th Mar - 15th Mar` - Mentor Feedback
 
-### Objective of Participation
+## Objective of Participation
 1. For Mentors
     - Exposing GovTech to more contributors.
     - High-quality mentorship experience for contributors.
@@ -32,7 +32,7 @@ _Can check detailed proposal format [here](https://github.com/Code4GovTech/C4GT/
     - SamagraX outreach
     - Extending the C4GT Community
 
-### Expected Outcomes 
+## Expected Outcomes 
   - Projects that make people (Growth Mindset) stick
   - Ownership (Autonomy)
   - Learning (Mastery)
