@@ -12,5 +12,5 @@
 | Risk/Exploratory |  |
 | Core Development | |
 | Skills |  |
-| Mentors | [Shruti](https://github.com/Shruti3004) |
+| Mentors | [Shruti Agarwal](https://github.com/Shruti3004) |
 | Project size ||
