@@ -50,11 +50,3 @@ _Can check detailed proposal format [here](https://github.com/Code4GovTech/C4GT/
 | Digital Certificates in a box for your college |  |  |
 | Worksheets in a box for schools | [Link](https://github.com/Code4GovTech/C4GT/wiki/WoC:-Worksheets-in-a-box-for-schools) | [Shruti Agarwal](https://github.com/Shruti3004) |
 | Eval framework, best practice experience blocks in govt | | |
-
-### Hinglish transformer: 
-
-Build a hugging face pipeline to train and fine-tune a transformer to translate Hinglish sentences (text containing Hindi and English words in Roman/Latin script) into English. The sentence will usually be a Hindi sentence transliterated into the Roman script with a few nouns in English. The task will involve generating synthetic Hinglish-English sentence pairs using 'Bhashini' Hindi<-> English translation models. The transformer should be available both as a hosted API service for streaming translation tasks and as a downloadable model for tabular data batch translations. 
-
-**End Goal :** Feedback data received in Hinglish should be translated to English
-
-**Potential Mentor/s:** [Gautam Rajeev](gautam@samagragovernance.in)
