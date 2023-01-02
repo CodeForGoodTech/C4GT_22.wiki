@@ -1,5 +1,5 @@
 # Samagra Development
-## Winter of Code 3.0 GDSC IIIT Kalyani Event Details
+### Winter of Code 3.0 GDSC IIIT Kalyani Event Details
 It is open-source program with collaborative efforts from 30+ Google Developer Student Clubs. The program will last for a period of 45 days and is based on the lines of GSoC. Student applicants are required to send their proposals to organizations to work on their open-source projects while their mentor evaluate them over a course of the event. Here is the list of projects provided by the Samagra Development. 
 
 
@@ -20,6 +20,23 @@ Event Timelines :
 - `20th Jan - 05th Mar` - Coding Phase
 - `05th Mar - 15th Mar` - Mentor Feedback
 
+### Objective of Participation
+1. For Mentors
+    - Exposing GovTech to more contributors.
+    - High quality mentorship experience for contributors.
+2. For Samagra
+    - GovTech awareness and Recruitment funnel
+    - SamagraX Community Contributions (Reflects on the quality of the projects)
+    - Growth for internal engineers as Engineers and Mentors
+    - Getting our repos ready for external contribution (Higher benchmark than internal projects)
+    - SamagraX outreach
+    - Extending the C4GT Community
+
+### Expected Outcomes 
+  - Projects that make people (Growth Mindset) stick
+  - Ownership (Autonomy)
+  - Learning (Mastery)
+  - Impact (Purpose)
 
 ## Project 1 : X-Admin Generator
 Generator connects the bridge between the CRUD APIs that comes from Sunbird-RC and the FrondEnd which is named as X-Admin.
@@ -59,3 +76,45 @@ The contributor has to think more of such features and implement them across the
 **Potential Mentor/s** [Harshil Jani](harshiljani2002@gmail.com)
 
 **Expected Skills :** `JavaScript`
+
+## Project 4 : Hinglish Transformer
+<!-- Description of the project goes here -->
+**End Goal :** 
+**Potential Mentor/s** [Name](email_address)
+**Expected Skills :** 
+
+## Project 5 : Immutable DB
+<!-- Description of the project goes here -->
+
+**End Goal :** 
+
+**Potential Mentor/s** [Name](email_address)
+
+**Expected Skills :** 
+
+## Project 6 : Digital Certificate in a box for college
+<!-- Description of the project goes here -->
+
+**End Goal :** 
+
+**Potential Mentor/s** [Name](email_address)
+
+**Expected Skills :** 
+
+## Project 7 : Worksheets in a box for schools
+<!-- Description of the project goes here -->
+
+**End Goal :** 
+
+**Potential Mentor/s** [Name](email_address)
+
+**Expected Skills :** 
+
+## Project 8 : Eval framework UI
+<!-- Description of the project goes here -->
+
+**End Goal :** 
+
+**Potential Mentor/s** [Name](email_address)
+
+**Expected Skills :** 
