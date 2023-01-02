@@ -79,8 +79,11 @@ The contributor has to think more of such features and implement them across the
 
 ## Project 4 : Hinglish Transformer
 <!-- Description of the project goes here -->
+
 **End Goal :** 
+
 **Potential Mentor/s** [Name](email_address)
+
 **Expected Skills :** 
 
 ## Project 5 : Immutable DB
