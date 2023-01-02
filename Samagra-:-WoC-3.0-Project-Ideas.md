@@ -13,7 +13,7 @@ These are some of the points which we would like to have in the proposals given 
 ```
 _Can check detailed proposal format [here](https://github.com/Code4GovTech/C4GT/wiki/Sample-Proposal)._
 
-Event Timelines : 
+### Event Timelines : 
 
 - `Upto 12th Jan` - Proposal Accepting Period
 - `12th Jan - 20th Jan` - Community Bonding Period
