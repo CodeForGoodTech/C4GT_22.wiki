@@ -11,6 +11,7 @@ These are some of the points which we would like to have in the proposals given 
 - Previous Open Source Experience (if any)
 - About Me section
 ```
+_Can check detailed proposal format [here](https://github.com/Code4GovTech/C4GT/wiki/Sample-Proposal).
 
 Event Timelines : 
 
