@@ -45,7 +45,7 @@ _Can check detailed proposal format [here](https://github.com/Code4GovTech/C4GT/
 ## Projects
 | Name   |      Links      |  Mentors |
 |----------|:-------------:|------:|
-| Hinglish transformer |  |  |
+| Hinglish transformer |  | [Gautam Rajeev](https://github.com/GautamR-Samagra) |
 | Immutable DB |   |   |
 | Digital Certificates in a box for your college |  |  |
 | Worksheets in a box for schools | | [Shruti](https://github.com/Shruti3004) |
@@ -57,4 +57,4 @@ Build a hugging face pipeline to train and fine-tune a transformer to translate 
 
 **End Goal :** Feedback data received in Hinglish should be translated to English
 
-**Potential Mentor/s** [Gautam Rajeev](gautam@samagragovernance.in)
+**Potential Mentor/s:** [Gautam Rajeev](gautam@samagragovernance.in)
