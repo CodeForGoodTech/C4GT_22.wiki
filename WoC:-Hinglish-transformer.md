@@ -11,9 +11,9 @@ Build a hugging face pipeline to train and fine-tune a transformer to translate 
 
 | Category | Rating |
 | :-- | :-- |
-| Difficulty | |
-| Risk/Exploratory |  |
-| Core Development | |
-| Skills |  |
+| Difficulty | Medium |
+| Risk/Exploratory | High |
+| Core Development | Python, PyTorch |
+| Skills | NLP  |
 | Mentors | [Gautam Rajeev]() |
 | Project size ||
