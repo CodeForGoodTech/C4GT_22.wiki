@@ -4,9 +4,11 @@ Build a hugging face pipeline to train and fine-tune a transformer to translate 
 
 **End Goal :** Feedback data received in Hinglish should be translated to English
 
-## Features to be Implemented
-
 ## Learning Path
+- Create corpus of Hinglish- English sentence pairs
+- Create pipeline for training transformer on corpus 
+- Create model finetuning pipeline for pre-trained model 
+- Create deployment setup 
 
 
 | Category | Rating |
@@ -15,5 +17,5 @@ Build a hugging face pipeline to train and fine-tune a transformer to translate 
 | Risk/Exploratory | High |
 | Core Development | Python, PyTorch |
 | Skills | NLP  |
-| Mentors | [Gautam Rajeev]() |
+| Mentors | [Gautam Rajeev](https://github.com/GautamR-Samagra) |
 | Project size ||
