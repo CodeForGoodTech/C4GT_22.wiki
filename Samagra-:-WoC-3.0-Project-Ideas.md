@@ -46,9 +46,5 @@ _Can check detailed proposal format [here](https://github.com/Code4GovTech/C4GT/
 | Name   |      Links      |  Mentors |
 |----------|:-------------:|------:|
 | Hinglish transformer | [Link](https://github.com/Code4GovTech/C4GT/wiki/WoC:-Hinglish-transformer) | [Gautam Rajeev](https://github.com/GautamR-Samagra) |
-| Immutable DB | [Link](https://github.com/Code4GovTech/C4GT/wiki/WoC:-Immutable-DB)  |   |
-| Digital Certificates in a box for your college | [Link](https://github.com/Code4GovTech/C4GT/wiki/WoC:-Digital-Certificates-in-a-box-for-your-college) |  |
-| Worksheets in a box for schools | [Link](https://github.com/Code4GovTech/C4GT/wiki/WoC:-Worksheets-in-a-box-for-schools) | [Shruti Agarwal](https://github.com/Shruti3004) |
 | Packing and implementing `ra-data-samagra` | [Link](https://github.com/Code4GovTech/C4GT/wiki/WoC:-Packing-and-implementing-%60ra-data-samagra%60) | [Harshil Jani](https://github.com/Harshil-Jani) |
 | Access Control Auth | [Link](https://github.com/Code4GovTech/C4GT/wiki/WoC:-Access-Control-Auth) | [Khushboo Agarwal](https://github.com/khushbooag4) |
-| Eval framework, best practice experience blocks in govt | | |
