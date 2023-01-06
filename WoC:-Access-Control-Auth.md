@@ -15,7 +15,7 @@ We are trying to provide an easy way for developers to use FusionAuth for authen
 
 | Category | Rating |
 | :-- | :-- |
-| Difficulty |  |
-| Risk/Exploratory | |
+| Difficulty | Medium |
+| Risk/Exploratory | Medium |
 | Skills | `Docker`, `Oauth2-OIDC`, `Nginx` |
 | Mentors | [Khushboo Agarwal](kushbooagarwal3584@gmail.com) |
