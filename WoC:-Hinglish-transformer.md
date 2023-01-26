@@ -10,6 +10,8 @@ Build a hugging face pipeline to train and fine-tune a transformer to translate 
 - Create model finetuning pipeline for pre-trained model 
 - Create deployment setup 
 
+Issues can be raised [here](https://github.com/DataGov-SamagraX/Hinglish_transformer)
+
 
 | Category | Rating |
 | :-- | :-- |
